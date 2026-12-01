@@ -1,0 +1,610 @@
+[
+  {
+    "name": "Shilu Tong",
+    "aliases": [
+      "佟世璐",
+      "Shilu TONG"
+    ],
+    "institution": "The Chinese University of Hong Kong, Shenzhen — School of Management and Economics",
+    "homepage": "https://myweb.cuhk.edu.cn/tongshilu/Home/Research",
+    "ssrnUrl": null,
+    "ssrnAuthorId": null,
+    "orcid": "https://orcid.org/0000-0003-1479-9178",
+    "research": [
+      "供应链信息与契约",
+      "供应链竞争",
+      "运营激励",
+      "运营与营销交叉",
+      "供应链金融"
+    ],
+    "verifiedAt": "2026-12-01",
+    "sources": [
+      "https://myweb.cuhk.edu.cn/tongshilu/Home/Research",
+      "https://pubsonline.informs.org/doi/10.1287/msom.2021.1011",
+      "https://researchportal.hkust.edu.hk/en/publications/channel-structures-of-online-retail-platforms/",
+      "https://pubsonline.informs.org/doi/10.1287/msom.2021.1011"
+    ],
+    "readingPath": [
+      {
+        "doi": "10.1287/msom.2021.1011",
+        "title": "Channel Structures of Online Retail Platforms",
+        "why": "从平台服务投入出发，学习代理、转售和双渠道选择的博弈建模。可见摘要明确研究渠道选择、批发价和零售数量，适合作为平台模型阅读入口；这里尚未提供全文精读。",
+        "level": "入门"
+      }
+    ]
+  },
+  {
+    "name": "Ming Hu",
+    "aliases": [
+      "胡明"
+    ],
+    "institution": "University of Toronto — Rotman School of Management",
+    "homepage": "https://individual.utoronto.ca/minghu/",
+    "ssrnUrl": "https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=1091956",
+    "ssrnAuthorId": "1091956",
+    "orcid": "https://orcid.org/0000-0003-0900-7631",
+    "research": [
+      "平台运营",
+      "共享经济",
+      "服务运营",
+      "运营管理与人工智能"
+    ],
+    "verifiedAt": "2026-12-01",
+    "sources": [
+      "https://individual.utoronto.ca/minghu/",
+      "https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=1091956"
+    ],
+    "readingPath": [
+      {
+        "doi": "10.1287/msom.2022.1161",
+        "title": "Value and Design of Traceability-Driven Blockchains",
+        "why": "从已核验全文入手，对比串行与并行供应链中的质量契约和可追溯性价值。",
+        "level": "进阶"
+      },
+      {
+        "doi": "10.2139/ssrn.7657460",
+        "title": "Robot Adoption and Service Polarization",
+        "why": "将服务定价、处理速度和顾客异质性结合起来阅读；当前只有元数据与摘要层证据。",
+        "level": "研究前沿"
+      }
+    ]
+  },
+  {
+    "name": "Gérard Cachon",
+    "aliases": [
+      "Gerard P Cachon",
+      "Gerard P. Cachon",
+      "Gérard P. Cachon"
+    ],
+    "institution": "University of Pennsylvania — The Wharton School",
+    "homepage": "https://oid.wharton.upenn.edu/profile/cachon/",
+    "ssrnUrl": "https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=828324",
+    "ssrnAuthorId": "828324",
+    "orcid": null,
+    "research": [
+      "运营战略",
+      "定价",
+      "供应链管理",
+      "可持续运营"
+    ],
+    "verifiedAt": "2026-12-01",
+    "sources": [
+      "https://oid.wharton.upenn.edu/profile/cachon/",
+      "https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=828324",
+      "https://hamsabastani.github.io/research.html"
+    ],
+    "readingPath": [
+      {
+        "doi": "10.2139/ssrn.5962739",
+        "title": "The Human-AI Contracting Paradox",
+        "why": "以委托代理框架进入人机协作激励问题；阅读时区分技术能力与监督激励。",
+        "level": "研究前沿"
+      },
+      {
+        "doi": "10.2139/ssrn.6899618",
+        "title": "The Enigma of Ticket Exchanges (and Other Reselling Markets) and the Design of Commission Fees",
+        "why": "沿预售、转售控制与佣金设计理解平台规则如何改变参与者收益。",
+        "level": "研究前沿"
+      }
+    ]
+  },
+  {
+    "name": "Gad Allon",
+    "aliases": [],
+    "institution": "University of Pennsylvania — The Wharton School",
+    "homepage": "https://oid.wharton.upenn.edu/profile/gadallon/",
+    "ssrnUrl": null,
+    "ssrnAuthorId": null,
+    "orcid": "https://orcid.org/0000-0002-4815-6667",
+    "research": [
+      "服务运营",
+      "运营战略",
+      "零工经济",
+      "供应链管理"
+    ],
+    "verifiedAt": "2026-12-01",
+    "sources": [
+      "https://oid.wharton.upenn.edu/profile/gadallon/",
+      "https://api.crossref.org/works/10.2139/ssrn.4411974"
+    ],
+    "readingPath": [
+      {
+        "doi": "10.2139/ssrn.4411974",
+        "title": "Measuring Strategic Behavior by Gig Economy Workers: Multihoming and Repositioning",
+        "why": "用结构估计研究司机跨平台选择与空间重定位；适合对照纯理论平台模型。",
+        "level": "实证拓展"
+      },
+      {
+        "doi": "10.2139/ssrn.7607823",
+        "title": "Value Capture in Supply Networks",
+        "why": "观察供应网络位置和企业能力怎样与相对利润率联系；摘要报告关联，应避免直接作因果解释。",
+        "level": "实证拓展"
+      }
+    ]
+  },
+  {
+    "name": "Senthil Veeraraghavan",
+    "aliases": [
+      "Senthil K. Veeraraghavan"
+    ],
+    "institution": "University of Pennsylvania — The Wharton School",
+    "homepage": "https://oid.wharton.upenn.edu/profile/senthilv/",
+    "ssrnUrl": null,
+    "ssrnAuthorId": null,
+    "orcid": null,
+    "research": [
+      "制造与供应链",
+      "市场设计",
+      "收益管理",
+      "排队博弈"
+    ],
+    "verifiedAt": "2026-12-01",
+    "sources": [
+      "https://oid.wharton.upenn.edu/profile/senthilv/"
+    ],
+    "readingPath": [
+      {
+        "doi": "10.2139/ssrn.7553925",
+        "title": "Childcare Waitlists",
+        "why": "以托育候补名单理解虚假在列需求、验证与容量灵活性；尚未在本站进行全文模型精读。",
+        "level": "研究前沿"
+      }
+    ]
+  },
+  {
+    "name": "Marshall Fisher",
+    "aliases": [
+      "Marshall L. Fisher"
+    ],
+    "institution": "University of Pennsylvania — The Wharton School",
+    "homepage": "https://oid.wharton.upenn.edu/profile/fisher/",
+    "ssrnUrl": "https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=872814",
+    "ssrnAuthorId": "872814",
+    "orcid": null,
+    "research": [
+      "零售运营",
+      "供应链管理"
+    ],
+    "verifiedAt": "2026-12-01",
+    "sources": [
+      "https://oid.wharton.upenn.edu/profile/fisher/",
+      "https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=872814"
+    ],
+    "readingPath": []
+  },
+  {
+    "name": "Serguei Netessine",
+    "aliases": [],
+    "institution": "University of Pennsylvania — The Wharton School",
+    "homepage": "https://oid.wharton.upenn.edu/profile/netessin/",
+    "ssrnUrl": "https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=235801",
+    "ssrnAuthorId": "235801",
+    "orcid": "https://orcid.org/0000-0002-3587-3894",
+    "research": [
+      "创新与创业",
+      "供应链",
+      "可持续运营",
+      "收益管理",
+      "激励"
+    ],
+    "verifiedAt": "2026-12-01",
+    "sources": [
+      "https://oid.wharton.upenn.edu/profile/netessin/",
+      "https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=235801",
+      "https://api.crossref.org/works/10.2139/ssrn.7580459"
+    ],
+    "readingPath": [
+      {
+        "doi": "10.2139/ssrn.7580459",
+        "title": "The Cost of Intelligence: Impacts of AI Data Centers on US Electricity Prices",
+        "why": "学习数据中心与电价问题的实证研究设计；需要在全文中进一步审查合成控制的识别条件。",
+        "level": "实证拓展"
+      }
+    ]
+  },
+  {
+    "name": "Christian Terwiesch",
+    "aliases": [],
+    "institution": "University of Pennsylvania — The Wharton School",
+    "homepage": "https://oid.wharton.upenn.edu/profile/terwiesc/",
+    "ssrnUrl": null,
+    "ssrnAuthorId": null,
+    "orcid": null,
+    "research": [
+      "医疗运营",
+      "创新管理",
+      "精益运营",
+      "新型服务交付"
+    ],
+    "verifiedAt": "2026-12-01",
+    "sources": [
+      "https://oid.wharton.upenn.edu/profile/terwiesc/"
+    ],
+    "readingPath": [
+      {
+        "doi": "10.2139/ssrn.4708466",
+        "title": "Prompting Diverse Ideas: Increasing AI Idea Variance",
+        "why": "从提示方式与创意多样性的实验比较入手，理解 AI 创新研究的测量设计。",
+        "level": "实证拓展"
+      }
+    ]
+  },
+  {
+    "name": "Víctor Martínez de Albéniz",
+    "aliases": [
+      "Victor Martinez-de-Albeniz",
+      "Victor Martinez de Albeniz",
+      "Víctor Martínez-de-Albéniz"
+    ],
+    "institution": "IESE Business School — University of Navarra",
+    "homepage": "https://www.iese.edu/faculty-research/faculty/victor-martinez-de-albeniz/",
+    "ssrnUrl": null,
+    "ssrnAuthorId": null,
+    "orcid": null,
+    "research": [
+      "零售",
+      "服务运营",
+      "供应链管理",
+      "教育运营"
+    ],
+    "verifiedAt": "2026-12-01",
+    "sources": [
+      "https://www.iese.edu/faculty-research/faculty/victor-martinez-de-albeniz/",
+      "https://blog.iese.edu/martinezdealbeniz/research/"
+    ],
+    "readingPath": [
+      {
+        "doi": "10.2139/ssrn.5699582",
+        "title": "Store-Specific Assortments in the Presence of Product Constraints",
+        "why": "先理解多门店共享产品约束，再阅读门店选品与跨店分配的联动。",
+        "level": "研究前沿"
+      }
+    ]
+  },
+  {
+    "name": "Vishal Gaur",
+    "aliases": [],
+    "institution": "Cornell University — SC Johnson College of Business",
+    "homepage": "https://business.cornell.edu/profiles/vg77/",
+    "ssrnUrl": null,
+    "ssrnAuthorId": null,
+    "orcid": "https://orcid.org/0000-0002-3095-4310",
+    "research": [
+      "供应链管理",
+      "电子商务",
+      "零售",
+      "数据驱动的预测与运营决策"
+    ],
+    "verifiedAt": "2026-12-01",
+    "sources": [
+      "https://business.cornell.edu/profiles/vg77/"
+    ],
+    "readingPath": [
+      {
+        "doi": "10.1287/mnsc.2023.4851",
+        "title": "Supply Chain Transparency and Blockchain Design",
+        "why": "阅读已有全文精读，先区分成本信息与订单信息，再分析容量约束下的披露设计。",
+        "level": "进阶"
+      }
+    ]
+  },
+  {
+    "name": "Jiri Chod",
+    "aliases": [
+      "Jiří Chod"
+    ],
+    "institution": "Boston College · Carroll School of Management",
+    "homepage": "https://www.bc.edu/content/bc-web/schools/carroll-school/faculty-research/faculty-directory/jiri-chod.html",
+    "ssrnUrl": null,
+    "ssrnAuthorId": null,
+    "orcid": null,
+    "research": [
+      "运营与金融交叉",
+      "供应链金融",
+      "产业组织",
+      "区块链与智能合约"
+    ],
+    "verifiedAt": "2026-12-01",
+    "sources": [
+      "https://www.bc.edu/content/bc-web/schools/carroll-school/faculty-research/faculty-directory/jiri-chod.html"
+    ],
+    "readingPath": [
+      {
+        "doi": "10.1287/mnsc.2019.3434",
+        "title": "On the Financing Benefits of Supply Chain Transparency and Blockchain Adoption",
+        "why": "对应已有全文精读：从供应商融资约束、信息不对称与信号传递切入区块链的运营价值。",
+        "level": "进阶"
+      }
+    ]
+  },
+  {
+    "name": "Nikolaos Trichakis",
+    "aliases": [
+      "Nikos Trichakis",
+      "Nikolaos K. Trichakis"
+    ],
+    "institution": "Massachusetts Institute of Technology · MIT Sloan School of Management",
+    "homepage": "https://mitsloan.mit.edu/faculty/directory/nikos-trichakis",
+    "ssrnUrl": null,
+    "ssrnAuthorId": null,
+    "orcid": "https://orcid.org/0000-0002-8324-9148",
+    "research": [
+      "资源分配的公平与效率",
+      "数据驱动优化",
+      "医疗运营",
+      "收益管理",
+      "供应链与金融运营"
+    ],
+    "verifiedAt": "2026-12-01",
+    "sources": [
+      "https://mitsloan.mit.edu/faculty/directory/nikos-trichakis",
+      "https://web.mit.edu/nitric/www/",
+      "https://pubsonline.informs.org/doi/10.1287/opre.2020.2008"
+    ],
+    "readingPath": [
+      {
+        "doi": "10.1287/opre.2020.2008",
+        "title": "Technical Note—On Revenue Management with Strategic Customers Choosing When and What to Buy",
+        "why": "对应已有全文精读：围绕策略顾客购买时机与产品选择，练习区分信息结构、均衡和收益近似保证。",
+        "level": "进阶"
+      }
+    ]
+  },
+  {
+    "name": "S. Alex Yang",
+    "aliases": [
+      "Alex Yang"
+    ],
+    "institution": "London Business School",
+    "homepage": "https://www.london.edu/faculty-and-research/faculty-profiles/y/yang-s",
+    "ssrnUrl": "https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=438306",
+    "ssrnAuthorId": "438306",
+    "orcid": "https://orcid.org/0000-0002-1238-1539",
+    "research": [
+      "供应链金融",
+      "商业信用",
+      "财务约束与运营决策",
+      "金融科技",
+      "平台治理"
+    ],
+    "verifiedAt": "2026-12-01",
+    "sources": [
+      "https://www.london.edu/faculty-and-research/faculty-profiles/y/yang-s",
+      "https://salexyang.com",
+      "https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=438306",
+      "https://storage.googleapis.com/production-domaincom-v1-0-4/424/1484424/weq6phqo/3ec46e0133e5485fa60ec8ae026eac1e?fileName=CV_SAYANG_202401.pdf"
+    ],
+    "readingPath": []
+  },
+  {
+    "name": "Gerry Tsoukalas",
+    "aliases": [],
+    "institution": "University of Oxford · Saïd Business School",
+    "homepage": "https://www.sbs.ox.ac.uk/about-us/people/gerry-tsoukalas",
+    "ssrnUrl": null,
+    "ssrnAuthorId": null,
+    "orcid": "https://orcid.org/0000-0003-2011-3646",
+    "research": [
+      "人工智能与市场竞争",
+      "平台设计与治理",
+      "激励与融资",
+      "人机交互",
+      "区块链与金融科技"
+    ],
+    "verifiedAt": "2026-12-01",
+    "sources": [
+      "https://www.sbs.ox.ac.uk/about-us/people/gerry-tsoukalas",
+      "https://gerrytsoukalas.com/",
+      "https://orcid.org/0000-0003-2011-3646"
+    ],
+    "readingPath": []
+  },
+  {
+    "name": "Yao Cui",
+    "aliases": [],
+    "institution": "Cornell University · SC Johnson College of Business",
+    "homepage": "https://business.cornell.edu/profiles/yc2268/",
+    "ssrnUrl": null,
+    "ssrnAuthorId": null,
+    "orcid": null,
+    "research": [
+      "运营创新",
+      "供应链",
+      "零工经济",
+      "公共部门运营",
+      "分析模型与实证研究"
+    ],
+    "verifiedAt": "2026-12-01",
+    "sources": [
+      "https://business.cornell.edu/profiles/yc2268/",
+      "https://apps.business.cornell.edu/faculty-research/faculty/vita/yc2268"
+    ],
+    "readingPath": [
+      {
+        "doi": "10.1287/mnsc.2023.4851",
+        "title": "Supply Chain Transparency and Blockchain Design",
+        "why": "对应已有全文精读：学习如何把供应链透明度、产能约束和区块链设计放入同一博弈模型。",
+        "level": "进阶"
+      }
+    ]
+  },
+  {
+    "name": "John R. Birge",
+    "aliases": [
+      "John Birge",
+      "John R Birge"
+    ],
+    "institution": "University of Chicago · Booth School of Business",
+    "homepage": "https://www.chicagobooth.edu/faculty/directory/b/john-r-birge",
+    "ssrnUrl": "https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=11862",
+    "ssrnAuthorId": "11862",
+    "orcid": null,
+    "research": [
+      "不确定性下的决策",
+      "随机规划",
+      "大规模优化",
+      "运营与金融交叉"
+    ],
+    "verifiedAt": "2026-12-01",
+    "sources": [
+      "https://www.chicagobooth.edu/faculty/directory/b/john-r-birge",
+      "https://faculty.chicagobooth.edu/john-birge/research",
+      "https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=11862"
+    ],
+    "readingPath": []
+  },
+  {
+    "name": "Dimitris Bertsimas",
+    "aliases": [],
+    "institution": "Massachusetts Institute of Technology · MIT Sloan School of Management",
+    "homepage": "https://mitsloan.mit.edu/faculty/directory/dimitris-bertsimas",
+    "ssrnUrl": "https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=17375",
+    "ssrnAuthorId": "17375",
+    "orcid": null,
+    "research": [
+      "优化与随机系统",
+      "稳健优化",
+      "机器学习",
+      "医疗分析",
+      "交通与金融应用"
+    ],
+    "verifiedAt": "2026-12-01",
+    "sources": [
+      "https://mitsloan.mit.edu/faculty/directory/dimitris-bertsimas",
+      "https://dbertsim.mit.edu/",
+      "https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=17375"
+    ],
+    "readingPath": []
+  },
+  {
+    "name": "Nitin Bakshi",
+    "aliases": [],
+    "institution": "University of Utah · David Eccles School of Business",
+    "homepage": "https://profiles.faculty.utah.edu/u6008135",
+    "ssrnUrl": null,
+    "ssrnAuthorId": null,
+    "orcid": "https://orcid.org/0000-0002-9825-189X",
+    "research": [
+      "供应链韧性",
+      "风险管理",
+      "低概率高损失事件",
+      "售后服务激励",
+      "运营安全与信息报告"
+    ],
+    "verifiedAt": "2026-12-01",
+    "sources": [
+      "https://profiles.faculty.utah.edu/u6008135"
+    ],
+    "readingPath": []
+  },
+  {
+    "name": "Diwas KC",
+    "aliases": [
+      "Diwas K.C.",
+      "KC Diwas"
+    ],
+    "institution": "Emory University · Goizueta Business School",
+    "homepage": "https://goizueta.emory.edu/faculty/profiles/diwas-kc",
+    "ssrnUrl": null,
+    "ssrnAuthorId": null,
+    "orcid": null,
+    "research": [
+      "医疗运营",
+      "数据分析",
+      "员工生产率",
+      "产能管理",
+      "技术采用与医疗组织"
+    ],
+    "verifiedAt": "2026-12-01",
+    "sources": [
+      "https://goizueta.emory.edu/faculty/profiles/diwas-kc"
+    ],
+    "readingPath": []
+  },
+  {
+    "name": "Hau L. Lee",
+    "aliases": [
+      "Hau Lee"
+    ],
+    "institution": "Stanford University · Graduate School of Business（荣休）",
+    "homepage": "https://kingcenter.stanford.edu/people/hau-lee",
+    "ssrnUrl": null,
+    "ssrnAuthorId": null,
+    "orcid": null,
+    "research": [
+      "全球供应链",
+      "物流与库存",
+      "可持续运营",
+      "社会责任"
+    ],
+    "verifiedAt": "2026-12-01",
+    "sources": [
+      "https://kingcenter.stanford.edu/people/hau-lee"
+    ],
+    "readingPath": []
+  },
+  {
+    "name": "David Simchi-Levi",
+    "aliases": [
+      "David Simchi Levi"
+    ],
+    "institution": "Massachusetts Institute of Technology",
+    "homepage": "https://ilpstex.mit.edu/content/faculty-profiles/david-simchilevi",
+    "ssrnUrl": null,
+    "ssrnAuthorId": null,
+    "orcid": null,
+    "research": [
+      "供应链设计与管理",
+      "库存管理",
+      "运输与路径规划",
+      "收益管理",
+      "数据驱动优化"
+    ],
+    "verifiedAt": "2026-12-01",
+    "sources": [
+      "https://ilpstex.mit.edu/content/faculty-profiles/david-simchilevi"
+    ],
+    "readingPath": []
+  },
+  {
+    "name": "Awi Federgruen",
+    "aliases": [],
+    "institution": "Columbia University · Columbia Business School（荣休）",
+    "homepage": "https://business.columbia.edu/faculty/people/awi-federgruen",
+    "ssrnUrl": null,
+    "ssrnAuthorId": null,
+    "orcid": null,
+    "research": [
+      "供应链与库存",
+      "生产和配送",
+      "服务运营",
+      "竞争协调与契约",
+      "应用概率与动态规划"
+    ],
+    "verifiedAt": "2026-12-01",
+    "sources": [
+      "https://business.columbia.edu/faculty/people/awi-federgruen"
+    ],
+    "readingPath": []
+  }
+]

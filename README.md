@@ -1,34 +1,28 @@
-# Lingyao Wang · OM Radar
+# OM Radar
 
-Personal academic homepage and operations-management research reading workspace.
+Open research discovery workspace for operations management: five journals since 2000, scholar activity, topic trends, evidence-labelled model tags and a bounded SSRN watchlist.
 
-- Homepage: https://LingyaoWang-Chloe.github.io/
-- OM Radar: https://LingyaoWang-Chloe.github.io/radar.html
+Website: https://lingyaowang-chloe.github.io/
 
-The initial catalogue contains 7,606 Crossref DOI records from MS, M&SOM, POM, OR and JOM, dated from 2020. Nine papers have evidence-based full-text reading notes. Unreviewed records are clearly labelled; keyword screening is not a verified methodological classification.
+## Data and methodology
 
-## For the owner
+- 17,082 Crossref records in the initial 2000–2026 snapshot; MS, M&SOM, POM, OR and JOM.
+- Scholar statistics measure this corpus, not lifetime output or research quality. Names are linked by curated aliases, ORCID or institution; uncertain name-only groups are hidden from rankings by default.
+- 22 curated scholar profiles. SSRN records have separate dates and provenance. The daily Crossref search checks up to 40 recent candidates per author and conservatively matches identities. It cannot guarantee complete SSRN coverage or detect every revision.
+- Nine full-text model/empirical reading notes. Other tags are explicitly preliminary. Public abstracts require reusable source rights.
+- Bookmarks, follows and notes remain in each visitor's browser.
 
-GitHub stores the website files and revision history. GitHub Pages publishes them. The Actions tab shows publication and data-update runs.
+## Maintain
 
-- Edit your profile in `index.html`.
-- The main reading interface is `radar.html`, `app.mjs` and `site.css`.
-- Curated reading notes and their source citations are in `analyses.json`.
-- The five journal JSON files contain public bibliographic records.
-- `ingest.py` refreshes the catalogue from Crossref without API keys.
-- `.github/workflows/pages.yml` publishes changes and refreshes metadata daily at 07:17 Asia/Shanghai. GitHub scheduling can be delayed. Full-text analyses require separate evidence review.
-
-Only permissively licensed abstracts are included verbatim. Other records link to publishers' original abstracts. Current author appointments are displayed only with verified academic source links. Private bookmarks and reading notes stay in each visitor's own browser.
-
-## Local verification
-
-Requires Python 3.12+ and Node.js 22+, with no third-party packages.
+Edit profiles.json for reviewed author identities, ssrn-seed.json for verified SSRN dates and summaries, taxonomy.json for classification rules, and analyses.json for sourced full-text notes. The website has no personal owner identity in its interface.
 
 ```sh
 python ingest.py --refresh
-node --test catalog.test.mjs
+python sync_ssrn.py
+node --test catalog.test.mjs discovery.test.mjs
 node build.mjs
-python -m http.server 4173 --directory _site
 ```
 
-The raw source-response cache in `private-raw/` is excluded from version control and publication. A failed refresh leaves the previously deployed website available.
+GitHub Actions publishes `_site` after tests pass and runs daily at 07:17 Asia/Shanghai (scheduling can be delayed). Failed journal ingestion prevents a new deployment. SSRN partial failures retain existing records and are visible in the coverage panel. Scheduled workflows in inactive public repositories may be paused by GitHub; check Actions periodically.
+
+The private-raw directory is excluded from Git and publication. Only the explicit build allowlist is published. No API keys are required.

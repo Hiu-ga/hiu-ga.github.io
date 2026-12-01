@@ -1,0 +1,759 @@
+{
+  "verifiedAt": "2026-12-01",
+  "papers": [
+    {
+      "id": "ssrn:5962739",
+      "doi": "10.2139/ssrn.5962739",
+      "title": "The Human-AI Contracting Paradox",
+      "authors": [
+        {
+          "name": "Hamsa Bastani",
+          "affiliations": [
+            "University of Pennsylvania — The Wharton School"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Gerard P Cachon",
+          "affiliations": [
+            "University of Pennsylvania — The Wharton School"
+          ],
+          "orcid": null
+        }
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5962739",
+      "postedDate": "2025-12-29",
+      "updatedDate": "2026-04-06",
+      "dateEvidence": "SSRN 官方页面明确标示 Posted 2025-12-29；Last revised 2026-04-06。核验于 2026-12-01；Date Written 不是首发日期，未使用 Crossref deposited 时间推断修订。Crossref 公共 API 已核对 DOI、标题与作者；记录类型为 posted-content。直接访问部分 SSRN 页面返回 403，本轮读取了搜索索引呈现的 SSRN 官方页面。",
+      "abstract": null,
+      "summary": "研究企业在人机协作中如何通过薪酬契约激励员工检查并纠正 AI 输出。文章用委托代理框架讨论 AI 可靠性、人工监督能力与组织采用决策之间的关系。",
+      "methods": [
+        "theory"
+      ],
+      "sourceUrls": [
+        "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5962739",
+        "https://api.crossref.org/works/10.2139/ssrn.5962739",
+        "https://hamsabastani.github.io/research.html"
+      ],
+      "publishedDoi": null,
+      "status": "working-paper",
+      "methodEvidence": "abstract"
+    },
+    {
+      "id": "ssrn:6899618",
+      "doi": "10.2139/ssrn.6899618",
+      "title": "The Enigma of Ticket Exchanges (and Other Reselling Markets) and the Design of Commission Fees",
+      "authors": [
+        {
+          "name": "Gerard P Cachon",
+          "affiliations": [
+            "University of Pennsylvania — The Wharton School"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Pnina Feldman",
+          "affiliations": [
+            "University of Virginia — Darden School of Business"
+          ],
+          "orcid": null
+        }
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6899618",
+      "postedDate": "2026-06-30",
+      "updatedDate": null,
+      "dateEvidence": "SSRN 官方页面明确标示 Posted 2026-06-30；未显示 Last revised，故 updatedDate 留空。核验于 2026-12-01；Date Written 不是首发日期，未使用 Crossref deposited 时间推断修订。DOI 已在 SSRN 官方 Suggested Citation 核对；本轮未完成 Crossref API 二次核验。直接访问部分 SSRN 页面返回 403，本轮读取了搜索索引呈现的 SSRN 官方页面。",
+      "abstract": null,
+      "summary": "研究预售产品的二级转售市场应如何设计，以及卖方为何会选择支持或限制转售。文章围绕票务场景，分析卖方对转售过程的控制、容量约束与佣金规则。",
+      "methods": [
+        "theory"
+      ],
+      "sourceUrls": [
+        "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6899618",
+        "https://papers.ssrn.com/sol3/Delivery.cfm/6899618.pdf?abstractid=6899618&mirid=1"
+      ],
+      "publishedDoi": null,
+      "status": "status-unverified",
+      "methodEvidence": "abstract"
+    },
+    {
+      "id": "ssrn:5501759",
+      "doi": "10.2139/ssrn.5501759",
+      "title": "Two-Sided Choices and Marketplace Management",
+      "authors": [
+        {
+          "name": "Ming Hu",
+          "affiliations": [
+            "University of Toronto — Rotman School of Management"
+          ],
+          "orcid": "0000-0003-0900-7631"
+        },
+        {
+          "name": "Yijie Zheng",
+          "affiliations": [
+            "University of Toronto — Rotman School of Management"
+          ],
+          "orcid": null
+        }
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5501759",
+      "postedDate": "2025-09-22",
+      "updatedDate": null,
+      "dateEvidence": "SSRN 官方页面明确标示 Posted 2025-09-22；未显示 Last revised，故 updatedDate 留空。核验于 2026-12-01；Date Written 不是首发日期，未使用 Crossref deposited 时间推断修订。Crossref 公共 API 已核对 DOI、标题与作者；记录类型为 posted-content。直接访问部分 SSRN 页面返回 403，本轮读取了搜索索引呈现的 SSRN 官方页面。",
+      "abstract": null,
+      "summary": "研究消费者与卖家相互选择时，平台如何制定佣金、管理卖家规模与商品组合，并决定集中定价。文章以最优运输理论构建双边选择模型，同时研究模型估计方法。",
+      "methods": [
+        "analytical"
+      ],
+      "sourceUrls": [
+        "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5501759",
+        "https://api.crossref.org/works/10.2139/ssrn.5501759",
+        "https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=1091956"
+      ],
+      "publishedDoi": null,
+      "status": "working-paper",
+      "methodEvidence": "abstract"
+    },
+    {
+      "id": "ssrn:7657460",
+      "doi": "10.2139/ssrn.7657460",
+      "title": "Robot Adoption and Service Polarization",
+      "authors": [
+        {
+          "name": "Ming Hu",
+          "affiliations": [
+            "University of Toronto — Rotman School of Management"
+          ],
+          "orcid": "0000-0003-0900-7631"
+        },
+        {
+          "name": "Jing Peng",
+          "affiliations": [
+            "University of Toronto — Rotman School of Management"
+          ],
+          "orcid": null
+        }
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7657460",
+      "postedDate": "2026-10-22",
+      "updatedDate": "2026-10-23",
+      "dateEvidence": "SSRN 官方页面明确标示 Posted 2026-10-22；Last revised 2026-10-23。核验于 2026-12-01；Date Written 不是首发日期，未使用 Crossref deposited 时间推断修订。DOI 已在 SSRN 官方 Suggested Citation 核对；本轮未完成 Crossref API 二次核验。直接访问部分 SSRN 页面返回 403，本轮读取了搜索索引呈现的 SSRN 官方页面。",
+      "abstract": null,
+      "summary": "研究企业同时提供人工与机器人服务时，如何联合决定服务速度与价格。模型关注顾客对质量的不同评价，以及机器人能力、运营成本和人员替代税在服务设计中的作用。",
+      "methods": [
+        "analytical"
+      ],
+      "sourceUrls": [
+        "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7657460"
+      ],
+      "publishedDoi": null,
+      "status": "status-unverified",
+      "methodEvidence": "abstract"
+    },
+    {
+      "id": "ssrn:4411974",
+      "doi": "10.2139/ssrn.4411974",
+      "title": "Measuring Strategic Behavior by Gig Economy Workers: Multihoming and Repositioning",
+      "authors": [
+        {
+          "name": "Gad Allon",
+          "affiliations": [
+            "University of Pennsylvania — The Wharton School"
+          ],
+          "orcid": "0000-0002-4815-6667"
+        },
+        {
+          "name": "Daniel Chen",
+          "affiliations": [
+            "Boston College — Carroll School of Management"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Ken Moon",
+          "affiliations": [
+            "Cornell University — SC Johnson College of Business",
+            "University of Pennsylvania — The Wharton School"
+          ],
+          "orcid": "0000-0003-2529-7122"
+        }
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4411974",
+      "postedDate": "2023-04-25",
+      "updatedDate": "2025-10-23",
+      "dateEvidence": "SSRN 官方页面明确标示 Posted 2023-04-25；Last revised 2025-10-23。核验于 2026-12-01；Date Written 不是首发日期，未使用 Crossref deposited 时间推断修订。Crossref 公共 API 已核对 DOI、标题与作者；记录类型为 posted-content。直接访问部分 SSRN 页面返回 403，本轮读取了搜索索引呈现的 SSRN 官方页面。",
+      "abstract": null,
+      "summary": "研究网约车与配送司机如何在多个平台和不同地理位置之间分配劳动。文章利用跨应用的工作与找单数据估计结构模型，比较跨平台接单和空间重定位中的行为成本。",
+      "methods": [
+        "empirical"
+      ],
+      "sourceUrls": [
+        "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4411974",
+        "https://api.crossref.org/works/10.2139/ssrn.4411974",
+        "https://oid.wharton.upenn.edu/profile/gadallon/"
+      ],
+      "publishedDoi": null,
+      "status": "working-paper",
+      "methodEvidence": "abstract"
+    },
+    {
+      "id": "ssrn:7607823",
+      "doi": "10.2139/ssrn.7607823",
+      "title": "Value Capture in Supply Networks",
+      "authors": [
+        {
+          "name": "Deepak Agrawal",
+          "affiliations": [
+            "Carnegie Mellon University — Tepper School of Business"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Gad Allon",
+          "affiliations": [
+            "University of Pennsylvania — The Wharton School"
+          ],
+          "orcid": "0000-0002-4815-6667"
+        },
+        {
+          "name": "Nikolay Osadchiy",
+          "affiliations": [
+            "Emory University — Goizueta Business School"
+          ],
+          "orcid": null
+        }
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7607823",
+      "postedDate": "2026-10-13",
+      "updatedDate": null,
+      "dateEvidence": "SSRN 官方页面明确标示 Posted 2026-10-13；未显示 Last revised，故 updatedDate 留空。核验于 2026-12-01；Date Written 不是首发日期，未使用 Crossref deposited 时间推断修订。DOI 已在 SSRN 官方 Suggested Citation 核对；本轮未完成 Crossref API 二次核验。直接访问部分 SSRN 页面返回 403，本轮读取了搜索索引呈现的 SSRN 官方页面。",
+      "abstract": null,
+      "summary": "研究企业在供应网络中能获得多少相对利润，以及研发和销售管理投入与这种价值获取有何关联。文章以焦点企业为中心，比较其与直接、间接供应商及客户的利润率，而非仅按距离最终需求的远近排列企业。",
+      "methods": [
+        "empirical"
+      ],
+      "sourceUrls": [
+        "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7607823"
+      ],
+      "publishedDoi": null,
+      "status": "status-unverified",
+      "methodEvidence": "abstract"
+    },
+    {
+      "id": "ssrn:7553925",
+      "doi": "10.2139/ssrn.7553925",
+      "title": "Childcare Waitlists",
+      "authors": [
+        {
+          "name": "Yueyang Zhong",
+          "affiliations": [
+            "London Business School"
+          ],
+          "orcid": "0000-0002-1245-3934"
+        },
+        {
+          "name": "Jun Li",
+          "affiliations": [
+            "University of Michigan — Stephen M. Ross School of Business"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Senthil K. Veeraraghavan",
+          "affiliations": [
+            "University of Pennsylvania — The Wharton School"
+          ],
+          "orcid": null
+        }
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7553925",
+      "postedDate": "2026-10-04",
+      "updatedDate": "2026-10-08",
+      "dateEvidence": "SSRN 官方页面明确标示 Posted 2026-10-04；Last revised 2026-10-08。核验于 2026-12-01；Date Written 不是首发日期，未使用 Crossref deposited 时间推断修订。Crossref 公共 API 已核对 DOI、标题与作者；记录类型为 posted-content。直接访问部分 SSRN 页面返回 403，本轮读取了搜索索引呈现的 SSRN 官方页面。",
+      "abstract": null,
+      "summary": "研究托育机构为何会同时出现长候补名单和闲置名额，重点关注已无入托需求却仍留在名单上的家庭及录取确认延迟。文章考察定期核实名单和混龄班级两种运营措施。",
+      "methods": [],
+      "sourceUrls": [
+        "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7553925",
+        "https://api.crossref.org/works/10.2139/ssrn.7553925",
+        "https://yueyang-zhong.com/research/"
+      ],
+      "publishedDoi": null,
+      "status": "working-paper",
+      "methodEvidence": null
+    },
+    {
+      "id": "ssrn:7580459",
+      "doi": "10.2139/ssrn.7580459",
+      "title": "The Cost of Intelligence: Impacts of AI Data Centers on US Electricity Prices",
+      "authors": [
+        {
+          "name": "Vishrut Rana",
+          "affiliations": [
+            "University of Pennsylvania — The Wharton School"
+          ],
+          "orcid": "0009-0005-5567-623X"
+        },
+        {
+          "name": "Christian Kaps",
+          "affiliations": [
+            "Harvard Business School"
+          ],
+          "orcid": "0000-0003-4642-010X"
+        },
+        {
+          "name": "Serguei Netessine",
+          "affiliations": [
+            "University of Pennsylvania — The Wharton School"
+          ],
+          "orcid": "0000-0002-3587-3894"
+        }
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7580459",
+      "postedDate": "2026-10-09",
+      "updatedDate": "2026-10-12",
+      "dateEvidence": "SSRN 官方页面明确标示 Posted 2026-10-09；Last revised 2026-10-12。核验于 2026-12-01；Date Written 不是首发日期，未使用 Crossref deposited 时间推断修订。Crossref 公共 API 已核对 DOI、标题与作者；记录类型为 posted-content。直接访问部分 SSRN 页面返回 403，本轮读取了搜索索引呈现的 SSRN 官方页面。",
+      "abstract": null,
+      "summary": "研究美国数据中心扩建与当地工业、居民电价之间的关系。文章结合季度数据中心容量、零售电价和公用事业销售数据，采用处理强度可反复累积的合成控制设计，并比较开发商和公用事业公司的差异。",
+      "methods": [
+        "empirical"
+      ],
+      "sourceUrls": [
+        "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7580459",
+        "https://api.crossref.org/works/10.2139/ssrn.7580459",
+        "https://www2.library.hbs.edu/working-knowledge/blaming-data-centers-for-higher-electric-bills-its-not-that-simple"
+      ],
+      "publishedDoi": null,
+      "status": "working-paper",
+      "methodEvidence": "abstract"
+    },
+    {
+      "id": "ssrn:4708466",
+      "doi": "10.2139/ssrn.4708466",
+      "title": "Prompting Diverse Ideas: Increasing AI Idea Variance",
+      "authors": [
+        {
+          "name": "Lennart Meincke",
+          "affiliations": [
+            "University of Pennsylvania",
+            "University of Pennsylvania — The Wharton School",
+            "WHU — Otto Beisheim School of Management"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Ethan R. Mollick",
+          "affiliations": [
+            "University of Pennsylvania — The Wharton School"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Christian Terwiesch",
+          "affiliations": [
+            "University of Pennsylvania — The Wharton School"
+          ],
+          "orcid": null
+        }
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4708466",
+      "postedDate": "2024-02-12",
+      "updatedDate": null,
+      "dateEvidence": "SSRN 官方页面明确标示 Posted 2024-02-12；未显示 Last revised，故 updatedDate 留空。核验于 2026-12-01；Date Written 不是首发日期，未使用 Crossref deposited 时间推断修订。DOI 已在 SSRN 官方 Suggested Citation 核对；本轮未完成 Crossref API 二次核验。直接访问部分 SSRN 页面返回 403，本轮读取了搜索索引呈现的 SSRN 官方页面。",
+      "abstract": null,
+      "summary": "研究不同提示方式如何改变 GPT-4 生成产品创意的多样性，并与人类生成的创意作比较。研究围绕面向大学生、售价低于 50 美元的产品构思，考察创意相似度、独特创意数量及创意空间耗尽速度。",
+      "methods": [
+        "empirical"
+      ],
+      "sourceUrls": [
+        "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4708466",
+        "https://oid.wharton.upenn.edu/profile/terwiesc/"
+      ],
+      "publishedDoi": null,
+      "status": "status-unverified",
+      "methodEvidence": "abstract"
+    },
+    {
+      "id": "ssrn:5699582",
+      "doi": "10.2139/ssrn.5699582",
+      "title": "Store-Specific Assortments in the Presence of Product Constraints",
+      "authors": [
+        {
+          "name": "Mert Çetin",
+          "affiliations": [
+            "Erasmus University Rotterdam — Department of Technology and Operations Management"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Victor Martinez-de-Albeniz",
+          "affiliations": [
+            "IESE Business School — University of Navarra"
+          ],
+          "orcid": null
+        }
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5699582",
+      "postedDate": "2025-11-14",
+      "updatedDate": null,
+      "dateEvidence": "SSRN 官方页面明确标示 Posted 2025-11-14；未显示 Last revised，故 updatedDate 留空。核验于 2026-12-01；Date Written 不是首发日期，未使用 Crossref deposited 时间推断修订。DOI 已在 SSRN 官方 Suggested Citation 核对；本轮未完成 Crossref API 二次核验。直接访问部分 SSRN 页面返回 403，本轮读取了搜索索引呈现的 SSRN 官方页面。",
+      "abstract": null,
+      "summary": "研究连锁零售商在产品总供应量受限时，如何为不同门店联合决定商品组合。文章构建跨店选品优化模型，设计求解方法，并利用跨国服装零售商数据估计门店与产品的匹配特征。",
+      "methods": [
+        "analytical",
+        "empirical"
+      ],
+      "sourceUrls": [
+        "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5699582",
+        "https://blog.iese.edu/martinezdealbeniz/research/",
+        "https://papers.ssrn.com/sol3/Delivery.cfm/5699582.pdf?abstractid=5699582&mirid=1"
+      ],
+      "publishedDoi": null,
+      "status": "working-paper",
+      "methodEvidence": "abstract"
+    },
+    {
+      "id": "ssrn:5274214",
+      "doi": "10.2139/ssrn.5274214",
+      "title": "Trade Credit and Renegotiation",
+      "authors": [
+        {
+          "name": "Jiri Chod",
+          "affiliations": [
+            "Boston College"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Evgeny Lyandres",
+          "affiliations": [
+            "Tel Aviv University"
+          ],
+          "orcid": null
+        }
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5274214",
+      "postedDate": "2025-05-29",
+      "updatedDate": "2026-05-17",
+      "dateEvidence": "SSRN 原始记录的索引文本明确显示 Posted: 29 May 2025；Last revised: 17 May 2026。未使用 Crossref deposit 日期。",
+      "abstract": null,
+      "summary": "研究商业信用如何影响买卖双方的再谈判和初始契约效率。模型比较买方借银行贷款后货到付款，与卖方借银行贷款并向买方提供赊销这两种融资安排。",
+      "methods": [
+        "theory"
+      ],
+      "summaryEvidence": "依据 SSRN 官方 Abstract 独立概括研究问题与设计，未经全文精读。",
+      "sourceUrls": [
+        "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5274214",
+        "https://papers.ssrn.com/sol3/Delivery.cfm/5274214.pdf?abstractid=5274214&mirid=1"
+      ],
+      "publishedDoi": null,
+      "status": "status-unverified",
+      "methodEvidence": "abstract"
+    },
+    {
+      "id": "ssrn:4497014",
+      "doi": "10.2139/ssrn.4497014",
+      "title": "Unlocking the Value of Real-Time AI Assistance: Who Benefits, and Why?",
+      "authors": [
+        {
+          "name": "Yao Cui",
+          "affiliations": [
+            "Cornell University · SC Johnson College of Business"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Zhaohui (Zoey) Jiang",
+          "affiliations": [
+            "Carnegie Mellon University · Tepper School of Business"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Qi Li",
+          "affiliations": [
+            "The Chinese University of Hong Kong, Shenzhen"
+          ],
+          "orcid": null
+        }
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4497014",
+      "postedDate": "2023-07-04",
+      "updatedDate": "2026-10-21",
+      "dateEvidence": "SSRN 原始记录的索引文本明确显示 Posted: 4 Jul 2023；Last revised: 21 Oct 2026。Date Written 不作为首次上线或修订日期。",
+      "abstract": null,
+      "summary": "研究实时 AI 辅助如何影响服务使用行为，以及这种影响是否随用户经验而变化。作者与国际汽车共享平台合作，围绕 AI 驾驶监测和反馈系统开展实证分析，考察当次使用及后续返回平台的行为。",
+      "methods": [
+        "empirical"
+      ],
+      "summaryEvidence": "依据 SSRN 官方 Abstract 独立概括研究问题与设计，未经全文精读。摘要未明确具体识别策略，故不标注随机实验或双重差分。",
+      "sourceUrls": [
+        "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4497014",
+        "https://papers.ssrn.com/sol3/Delivery.cfm/4497014.pdf?abstractid=4497014&mirid=1"
+      ],
+      "publishedDoi": null,
+      "status": "status-unverified",
+      "methodEvidence": "abstract"
+    },
+    {
+      "id": "ssrn:5386338",
+      "doi": "10.2139/ssrn.5386338",
+      "title": "On the Fragility of AI Agent Collusion",
+      "authors": [
+        {
+          "name": "Jussi Keppo",
+          "affiliations": [
+            "National University of Singapore · NUS Business School"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Yuze Li",
+          "affiliations": [
+            "The Chinese University of Hong Kong"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Gerry Tsoukalas",
+          "affiliations": [
+            "University of Pennsylvania · The Wharton School",
+            "Boston University",
+            "Luohan Academy"
+          ],
+          "orcid": "0000-0003-2011-3646"
+        },
+        {
+          "name": "Nuo Yuan",
+          "affiliations": [
+            "City University of Hong Kong (Dongguan)"
+          ],
+          "orcid": null
+        }
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5386338",
+      "postedDate": "2025-08-12",
+      "updatedDate": "2026-08-05",
+      "dateEvidence": "SSRN 原始记录的索引文本明确显示 Posted: 12 Aug 2025；Last revised: 5 Aug 2026。作者官网将此项列为 Working Paper；论文署名机构按 SSRN 当时记录保留。",
+      "abstract": null,
+      "summary": "研究企业使用不同 AI 定价代理时，算法合谋能否持续。论文结合简化的重复定价模型与开源大语言模型代理实验，考察耐心、数据访问、算法和模型能力等异质性。",
+      "methods": [
+        "theory"
+      ],
+      "summaryEvidence": "依据 SSRN 官方 Abstract；其明确包含 stylized repeated-pricing model 与 LLM 代理计算实验，后者未据此归为现实数据实证。",
+      "sourceUrls": [
+        "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5386338",
+        "https://papers.ssrn.com/sol3/Delivery.cfm/5386338.pdf?abstractid=5386338&mirid=1&type=2",
+        "https://gerrytsoukalas.com/"
+      ],
+      "publishedDoi": null,
+      "status": "working-paper",
+      "methodEvidence": "abstract"
+    },
+    {
+      "id": "ssrn:6448898",
+      "doi": "10.2139/ssrn.6448898",
+      "title": "The AI Layoff Trap",
+      "authors": [
+        {
+          "name": "Brett Hemenway Falk",
+          "affiliations": [
+            "University of Pennsylvania · Department of Computer and Information Science"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Gerry Tsoukalas",
+          "affiliations": [
+            "University of Pennsylvania · The Wharton School",
+            "Boston University",
+            "Luohan Academy"
+          ],
+          "orcid": "0000-0003-2011-3646"
+        }
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6448898",
+      "postedDate": "2026-04-11",
+      "updatedDate": "2026-11-21",
+      "dateEvidence": "SSRN 官方索引：Posted 11 Apr 2026；Last revised 21 Nov 2026。2026-12-01 核验。",
+      "abstract": null,
+      "summary": "研究 AI 自动化替代劳动时，企业的成本节约动机如何与消费需求变化相互作用。论文建立按任务划分生产活动的竞争经济模型，将企业自动化选择、劳动替代和需求外部性纳入同一框架，并分析相关政策。",
+      "methods": [
+        "theory"
+      ],
+      "summaryEvidence": "依据 SSRN 官方 Abstract 独立概括研究问题与设计，未经全文精读。",
+      "sourceUrls": [
+        "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6448898",
+        "https://papers.ssrn.com/sol3/Delivery.cfm/6448898.pdf?abstractid=6448898&mirid=1",
+        "https://gerrytsoukalas.com/",
+        "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=6448898&mirid=1&type=2"
+      ],
+      "publishedDoi": null,
+      "status": "status-unverified",
+      "methodEvidence": "abstract"
+    },
+    {
+      "id": "ssrn:5979017",
+      "doi": "10.2139/ssrn.5979017",
+      "title": "Team Operations and Peer Reporting: Pulling the \"Andon Cord\" on Loyalty",
+      "authors": [
+        {
+          "name": "Nitin Bakshi",
+          "affiliations": [
+            "University of Utah"
+          ],
+          "orcid": "0000-0002-9825-189X"
+        },
+        {
+          "name": "Manu Goyal",
+          "affiliations": [
+            "University of Utah · David Eccles School of Business"
+          ],
+          "orcid": null
+        }
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5979017",
+      "postedDate": "2026-01-02",
+      "updatedDate": "2026-05-17",
+      "dateEvidence": "SSRN 原始记录的索引文本明确显示 Posted: 2 Jan 2026；Last revised: 17 May 2026。Crossref 官方记录核实 DOI/标题及 posted 年 2026，未提供月日或出版关联；月日取 SSRN。",
+      "abstract": null,
+      "summary": "研究团队成员可以观察同伴努力、管理者却无法识别偷懒者时，同伴报告与团队忠诚如何影响道德风险。论文使用动态团队博弈，将努力、报告行为和对同伴的忠诚纳入激励与信息框架。",
+      "methods": [
+        "theory"
+      ],
+      "summaryEvidence": "依据 SSRN 官方 Abstract；其明确使用 dynamic team games，介绍仅覆盖研究问题与设计。",
+      "sourceUrls": [
+        "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5979017",
+        "https://papers.ssrn.com/sol3/Delivery.cfm/5979017.pdf?abstractid=5979017&mirid=1&type=2",
+        "https://api.crossref.org/works/10.2139/ssrn.5979017"
+      ],
+      "publishedDoi": null,
+      "status": "status-unverified",
+      "methodEvidence": "abstract"
+    },
+    {
+      "id": "ssrn:5243393",
+      "doi": "10.2139/ssrn.5243393",
+      "title": "Information Dependency in Mitigating Disruption Cascades: Value of Perfect Network Information",
+      "authors": [
+        {
+          "name": "Nitin Bakshi",
+          "affiliations": [
+            "University of Utah"
+          ],
+          "orcid": "0000-0002-9825-189X"
+        }
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5243393",
+      "postedDate": "2025-05-07",
+      "updatedDate": null,
+      "dateEvidence": "SSRN 原始记录的索引文本明确显示 Posted: 7 May 2025；未找到 Last revised，保留空值。Crossref 官方记录核实 DOI/标题及 posted 年 2025。本文自述为 Bakshi–Mohan (2024) 的 companion paper，不能直接认定为那篇期刊论文的版本。",
+      "abstract": null,
+      "summary": "研究企业不了解完整供应网络或部分运营参数时，获取完美网络信息对中断防护投资有多大价值。这篇配套研究承接既有供应链中断网络博弈，考察完美网络信息价值与企业中断损失之间的关系。",
+      "methods": [
+        "theory"
+      ],
+      "summaryEvidence": "依据 SSRN 官方 Abstract 与关键词 network games 独立概括；这是 2024 年论文的 companion paper，未经全文精读。",
+      "sourceUrls": [
+        "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5243393",
+        "https://papers.ssrn.com/sol3/Delivery.cfm/5243393.pdf?abstractid=5243393&mirid=1",
+        "https://api.crossref.org/works/10.2139/ssrn.5243393"
+      ],
+      "publishedDoi": null,
+      "status": "status-unverified",
+      "methodEvidence": "abstract"
+    },
+    {
+      "id": "ssrn:5280612",
+      "doi": "10.2139/ssrn.5280612",
+      "title": "Drivers of Extreme Electricity Prices: Evidence from Winter Storm Uri",
+      "authors": [
+        {
+          "name": "Ignacia Mercadal",
+          "affiliations": [
+            "University of Florida"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Michael Pavlin",
+          "affiliations": [
+            "Wilfrid Laurier University · School of Business & Economics"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Ali Hortaçsu",
+          "affiliations": [
+            "University of Chicago",
+            "National Bureau of Economic Research"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "John R. Birge",
+          "affiliations": [
+            "University of Chicago · Booth School of Business"
+          ],
+          "orcid": null
+        }
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5280612",
+      "postedDate": "2025-06-03",
+      "updatedDate": "2026-07-27",
+      "dateEvidence": "SSRN 原始论文记录的索引文本明确显示 Posted: 3 Jun 2025；Last revised: 27 Jul 2026。合作者机构保留该论文页面的署名版本，不视为当前职位核验。",
+      "abstract": null,
+      "summary": "研究 2021 年 Uri 冬季风暴期间美国 MISO 南部市场电价激增的来源。作者使用发电机组层面的报价、调度和停机数据，依据报价最优性条件分解燃料成本、需求、停机和策略性加价的作用。",
+      "methods": [
+        "empirical"
+      ],
+      "summaryEvidence": "依据 SSRN 官方 Abstract；其明确使用 generator-level bids, dispatch and outages 数据及报价最优性条件，介绍不转述估计结论。",
+      "sourceUrls": [
+        "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5280612",
+        "https://papers.ssrn.com/sol3/Delivery.cfm/5280612.pdf?abstractid=5280612&mirid=1&type=2"
+      ],
+      "publishedDoi": null,
+      "status": "status-unverified",
+      "methodEvidence": "abstract"
+    },
+    {
+      "id": "ssrn:5119391",
+      "doi": "10.2139/ssrn.5119391",
+      "title": "Pricing and Capacity Decisions in Platform Competition with Network Externalities",
+      "authors": [
+        {
+          "name": "John R. Birge",
+          "affiliations": [
+            "University of Chicago · Booth School of Business"
+          ],
+          "orcid": null
+        },
+        {
+          "name": "Emin Ozyoruk",
+          "affiliations": [
+            "University of Chicago · Booth School of Business"
+          ],
+          "orcid": null
+        }
+      ],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5119391",
+      "postedDate": "2025-02-11",
+      "updatedDate": "2025-12-09",
+      "dateEvidence": "SSRN 论文与 John R. Birge 作者页索引文本均明确显示 Posted: 11 Feb 2025；Last revised: 9 Dec 2025。未使用 Crossref deposit 日期。",
+      "abstract": null,
+      "summary": "研究网络外部性的结构如何影响网约车平台竞争、定价与产能决策。论文将拥堵及乘客与司机的空间距离引起的服务差异引入平台竞争模型，分析均衡存在性、唯一性和市场进入条件。",
+      "methods": [
+        "theory"
+      ],
+      "summaryEvidence": "依据 SSRN 官方 Abstract；其明确建立 ride-hailing platform competition model 并分析均衡，未经全文精读。",
+      "sourceUrls": [
+        "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5119391",
+        "https://papers.ssrn.com/sol3/Delivery.cfm/5119391.pdf?abstractid=5119391&mirid=1&type=2",
+        "https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=11862"
+      ],
+      "publishedDoi": null,
+      "status": "status-unverified",
+      "methodEvidence": "abstract"
+    }
+  ]
+}
