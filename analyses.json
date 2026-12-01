@@ -1,0 +1,563 @@
+[
+  {
+    "doi": "10.1002/joom.1239",
+    "title": "Supplier bottleneck and information dissemination",
+    "journal": "JOM",
+    "method": "empirical",
+    "publicationYear": 2023,
+    "onlineDate": "2023-02-14",
+    "evidenceLevel": "fulltext",
+    "sourceVersion": "出版社开放获取正式版，CC BY-NC；Journal of Operations Management 69(4):558–585",
+    "verifiedAt": "2026-12-01",
+    "question": "互补供应商增多如何影响产能瓶颈？买方的预测信息是否被供应商采用？",
+    "summary": "实验结果偏离完全理性基准，作者据此构建含信息处理异质性的行为模型。",
+    "model": {
+      "players": "中国一所大学的 112 名学生；两供应商组 48 人、三供应商组 64 人，共 8 个实验批次。",
+      "decisions": "供应商数量、买方预测报告、个体产能，以及各供应商产能最小值所定义的有效产能。",
+      "timing": "随机分配处理与角色；3 轮练习、10 轮付酬，批次内匿名重新匹配。",
+      "information": "供应商数量由实验处理改变；预测报告由参与者选择，预测与产能的回归关系不单独证明因果效应。",
+      "assumptions": "处理比较依赖随机分配有效和批次间无干扰；同批次决策相关需纳入推断。",
+      "solution": "个体固定效应线性回归、以回归实现的处理组差异检验；标准误按批次聚类，报告单侧 p 值。",
+      "extensions": "附录 B 用单人供应商任务控制需求理解差异；§5 用行为模型解释实验规律，另辅以从业者访谈。"
+    },
+    "findings": [
+      {
+        "text": "三供应商处理的个体产能与有效产能更低，报告差异分别为 −35.07 和 −61.19。",
+        "condition": "本实验参数与学生样本；按批次聚类的单侧 p 值分别为 .016 和 .002，不能直接外推至所有供应链。",
+        "locator": "§4.2.2–4.2.3，Table 2，印刷页 564（PDF 第 7 页）"
+      },
+      {
+        "text": "预测报告与供应商产能正相关；两组回归系数分别为 0.70 和 0.42。",
+        "condition": "个体固定效应回归，单侧 p<.001 与 p=.007；预测未被随机操纵，属于行为关联证据。",
+        "locator": "§4.2.1，Table 1，印刷页 563（PDF 第 6 页）"
+      }
+    ],
+    "limitations": "学生实验仅有 8 个聚类批次；互补关系及收益参数特定。行为模型的预测夸大可获双赢结论不等于真实企业中的已识别因果效应。",
+    "sources": [
+      {
+        "label": "出版社开放全文",
+        "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/joom.1239",
+        "locator": "设计：§4.1；实证结果：§4.2；行为解释：§5"
+      },
+      {
+        "label": "出版社 PDF（CC BY-NC）",
+        "url": "https://onlinelibrary.wiley.com/doi/pdf/10.1002/joom.1239",
+        "locator": "样本与设计：印刷页 562；Table 1：563；Table 2：564"
+      }
+    ],
+    "authorsBackground": [
+      {
+        "name": "Meng Li",
+        "institution": "University of Houston, C. T. Bauer College of Business",
+        "role": "Professor; Chair of Decision & Information Sciences; Endowed C. T. Bauer Chair of AI",
+        "research": "管理行为、人机交互、供应链与人工智能。",
+        "url": "https://bauerstories.uh.edu/ai-expert-rises-in-rank/",
+        "verifiedAt": "2026-12-01"
+      }
+    ]
+  },
+  {
+    "doi": "10.1287/mnsc.2023.4851",
+    "title": "Supply Chain Transparency and Blockchain Design",
+    "journal": "MS",
+    "publicationYear": 2024,
+    "onlineDate": "2023-11-09",
+    "evidenceLevel": "fulltext",
+    "sourceVersion": "出版社开放获取正式版，CC BY 4.0；Management Science 70(5):3245–3263",
+    "verifiedAt": "2026-12-01",
+    "question": "何时应共享采购成本与买方订货状态？",
+    "summary": "透明度通过合同灵活性与产能争夺影响利润；最优共享范围取决于产能。",
+    "model": {
+      "players": "有限产能制造商、两个买方；制造商有低成本但可能中断的主供应商和高成本备用供应商。",
+      "decisions": "制造商定批发价；买方选择订货量及是否参与合同。",
+      "timing": "无区块链：统一定价后同时订货。有区块链：预先约定状态依存价格和数量，随机状态实现后自动执行。",
+      "information": "区分纵向采购成本透明与横向订货状态透明。",
+      "assumptions": "线性需求、线性产能分配；解析基准中需求到达与主供应商不中断概率均为 1/2，a≥4c。",
+      "solution": "逆向归纳求子博弈精炼均衡；不透明订货子博弈采用贝叶斯纳什均衡。",
+      "extensions": "第 6 节比较不同透明度组合；在线附录 D–H 另列扩展，本文卡片未逐项核验。"
+    },
+    "findings": [
+      {
+        "text": "同时开放两类信息并非总能增加供应链利润。",
+        "condition": "定理 1 的产能阈值以上利润增加，阈值及以下减少；仅限该基准模型。",
+        "locator": "§5.1，Theorem 1"
+      },
+      {
+        "text": "总利润上升也可能需要制造商补偿买方才能推动采用。",
+        "condition": "产能中等且仍存在配给竞争；足够高产能时各方可以同时获益。",
+        "locator": "§5.2，Theorem 2(c)"
+      },
+      {
+        "text": "部分低产能情形适合只共享成本信息。",
+        "condition": "第 6 节界定的特定低产能区间；不能推广为所有低产能供应链。",
+        "locator": "§6，Theorem 3"
+      }
+    ],
+    "limitations": "理论比较建立在线性需求与特定分配规则之上；不是区块链采用效果的实证估计。",
+    "sources": [
+      {
+        "label": "出版社开放全文（CC BY 4.0）",
+        "url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2023.4851",
+        "locator": "模型：§3–4；结论：§5–6"
+      }
+    ],
+    "authorsBackground": [
+      {
+        "name": "Yao Cui",
+        "institution": "Cornell University, SC Johnson College of Business",
+        "role": "Associate Professor",
+        "research": "运营创新、供应链与零工经济；结合分析模型和实证方法。",
+        "url": "https://business.cornell.edu/profiles/yc2268/",
+        "verifiedAt": "2026-12-01"
+      }
+    ],
+    "method": "theory"
+  },
+  {
+    "doi": "10.1287/msom.2022.1161",
+    "title": "Value and Design of Traceability-Driven Blockchains",
+    "journal": "MSOM",
+    "publicationYear": 2023,
+    "onlineDate": "2023-01-23",
+    "evidenceLevel": "fulltext",
+    "sourceVersion": "出版社开放获取正式版，CC BY 4.0；M&SOM 25(3):1099–1116",
+    "verifiedAt": "2026-12-01",
+    "question": "供应链结构如何改变可追溯性对质量激励的作用？",
+    "summary": "串行链中追溯缓解双重道德风险；并行采购中精准召回也可能削弱质量激励。",
+    "model": {
+      "players": "一个买方与两个供应商，分别比较串行加工链和并行采购链。",
+      "decisions": "结果依存批发价与不可观察的质量投入 q。",
+      "timing": "串行：买方先向下游供应商报价，下游再向上游报价，两供应商同时选质量。并行：买方报价后两供应商同时选质量。",
+      "information": "努力不可契约化；追溯改变可观察的缺陷责任和召回范围。",
+      "assumptions": "质量成本 θq^γ；串行成品合格率 q1q2；并行基准各采购半单位；分析依赖内点解条件。",
+      "solution": "求质量合同均衡，结合参与约束和激励约束比较追溯前后结果。",
+      "extensions": "§5 分析数据访问权限、共识机制与数据治理。"
+    },
+    "findings": [
+      {
+        "text": "串行供应链中，追溯提高两供应商质量和各方利润。",
+        "condition": "串行基准模型及其内点解假设。",
+        "locator": "§3.3–3.4，Theorems 1–2"
+      },
+      {
+        "text": "并行供应链中，精准召回可能降低供应商质量和利润。",
+        "condition": "缺陷损失超过 Theorem 3 的阈值；买方与供应链总利润仍提高。",
+        "locator": "§4.2–4.3，Theorems 3–4"
+      }
+    ],
+    "limitations": "两种供应链的结论不能互换；追溯收益还受合同、质量成本和数据可信度约束。",
+    "sources": [
+      {
+        "label": "出版社开放全文（CC BY 4.0）",
+        "url": "https://pubsonline.informs.org/doi/10.1287/msom.2022.1161",
+        "locator": "串行模型：§3.1；并行模型：§4；结论：Theorems 1–4"
+      }
+    ],
+    "authorsBackground": [
+      {
+        "name": "Yao Cui",
+        "institution": "Cornell University, SC Johnson College of Business",
+        "role": "Associate Professor",
+        "research": "运营创新、供应链与零工经济；结合分析模型和实证方法。",
+        "url": "https://business.cornell.edu/profiles/yc2268/",
+        "verifiedAt": "2026-12-01"
+      }
+    ],
+    "method": "theory"
+  },
+  {
+    "doi": "10.1287/mnsc.2019.3434",
+    "title": "On the Financing Benefits of Supply Chain Transparency and Blockchain Adoption",
+    "journal": "MS",
+    "publicationYear": 2020,
+    "onlineDate": "2020-05-14",
+    "evidenceLevel": "fulltext",
+    "sourceVersion": "作者 MIT 主页公开的期刊 Articles in Advance 排版版，2020，1–19 页；非自行推定的接收稿",
+    "verifiedAt": "2026-12-01",
+    "question": "可核验库存能否以更低代价向贷款人传递企业质量？",
+    "summary": "库存与贷款申请的信号成本不同；透明交易可以降低优质企业的分离成本。",
+    "model": {
+      "players": "掌握自身质量的企业与竞争性、盈亏平衡的贷款人。",
+      "decisions": "企业选贷款、库存与产量；贷款人根据信号定融资条件。",
+      "timing": "企业知晓类型；贷款或库存信号进入融资决策；采购、生产后需求成败实现并偿债。",
+      "information": "高低类型有不同成功率与成功时市场规模；比较库存可核验和仅贷款可观察。",
+      "assumptions": "线性逆需求，库存全由信用融资；基准残值和监测成本为零。",
+      "solution": "纯策略完美贝叶斯纳什均衡；重点比较最低成本分离均衡。",
+      "extensions": "§2.5 考察市场规模与残值；电子附录放松零监测成本；§3 描述 b_verify。"
+    },
+    "findings": [
+      {
+        "text": "透明库存可能实现贷款申请无法实现的类型分离，或以更低成本实现分离。",
+        "condition": "优质企业失败概率处于 Theorem 1 的相应阈值区间；并非所有参数下严格占优。",
+        "locator": "§2.4，Theorem 1；公开 PDF 第 10 页"
+      },
+      {
+        "text": "库存可按采购成本无损变现时，库存信号优势消失。",
+        "condition": "输入品残值等于全部采购成本。",
+        "locator": "§2.5，Corollary 2；公开 PDF 第 11 页"
+      }
+    ],
+    "limitations": "收益依赖借贷双方信息不对称与低成本核验；技术示范不能视为普遍采用收益的实证证据。",
+    "sources": [
+      {
+        "label": "作者公开全文（MIT）",
+        "url": "https://www.mit.edu/~nitric/supplyChainBlockchain.pdf",
+        "locator": "模型：§2，第 5–8 页；主结果：§2.4–2.5，第 9–11 页"
+      },
+      {
+        "label": "出版社出版记录",
+        "url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2019.3434",
+        "locator": "Management Science 66(10):4378–4396；2020 年在线与入刊"
+      }
+    ],
+    "authorsBackground": [
+      {
+        "name": "Jiri Chod",
+        "institution": "Boston College, Carroll School of Management",
+        "role": "Ferrante Family Professor and Chairperson",
+        "research": "运营管理、产业组织与公司金融；博士毕业于 University of Rochester。",
+        "url": "https://www.bc.edu/content/bc-web/schools/carroll-school/faculty-research/faculty-directory/jiri-chod.html",
+        "verifiedAt": "2026-12-01"
+      },
+      {
+        "name": "Nikolaos Trichakis",
+        "institution": "MIT Sloan School of Management",
+        "role": "J.C. Penney Professor of Management; Professor of Operations Management",
+        "research": "不确定性优化、数据驱动优化及医疗、供应链与金融应用；MIT 运筹学博士。",
+        "url": "https://mitsloan.mit.edu/faculty/directory/nikos-trichakis",
+        "verifiedAt": "2026-12-01"
+      }
+    ],
+    "method": "theory"
+  },
+  {
+    "doi": "10.1287/mnsc.2021.4225",
+    "title": "Platform Tokenization: Financing, Governance, and Moral Hazard",
+    "journal": "MS",
+    "publicationYear": 2022,
+    "onlineDate": "2022-03-08",
+    "evidenceLevel": "fulltext",
+    "sourceVersion": "作者 MIT 主页公开的期刊 Articles in Advance 排版版，2022，1–23 页；非自行推定的接收稿",
+    "verifiedAt": "2026-12-01",
+    "question": "代币融资与去中心化治理如何影响平台创业者的努力及融资约束？",
+    "summary": "代币化可缓解努力不足和用户被事后加价的问题，但融资上限可能限制平台容量。",
+    "model": {
+      "players": "无初始资金的创业者、外部投资者及平台买卖双方。",
+      "decisions": "容量、融资份额、私有努力、交易费率与卖方进入。",
+      "timing": "第 0 期融资、建容量、投入努力；以后无限期重复进入与交易。代币方案在投入后锁定费率。",
+      "information": "努力不可契约化；卖方进入成本沉没后面临平台加价。",
+      "assumptions": "确定且平稳的供需、相同折现率；代币总量固定且为平台唯一支付手段。",
+      "solution": "逆向归纳与动态规划，比较重复 Stackelberg 运营博弈下两种融资机制。",
+      "extensions": "§6 放松资金全部投入容量的承诺，研究 ICO 资金挪用。"
+    },
+    "findings": [
+      {
+        "text": "忽略努力激励时，传统股权模式弱优于代币模式。",
+        "condition": "Proposition 1 的无努力情形；代币流动性高且容量昂贵时可能严格占优。",
+        "locator": "§5.1，Proposition 1；公开 PDF 第 11 页"
+      },
+      {
+        "text": "容量成本充分低时，代币模式可因激励与治理优势严格占优。",
+        "condition": "§5 的函数设定及可行创业项目，容量成本 K 位于充分小区间。",
+        "locator": "§5.2，Proposition 2；公开 PDF 第 11 页"
+      }
+    ],
+    "limitations": "理论比较依赖所设融资与治理机制；基准未把监管差异、额外开发成本等现实因素全部纳入。",
+    "sources": [
+      {
+        "label": "作者公开全文（MIT）",
+        "url": "https://web.mit.edu/nitric/www/platformToken.pdf",
+        "locator": "模型：§2–4，第 4–9 页；主结果：§5，第 10–13 页"
+      },
+      {
+        "label": "出版社出版记录",
+        "url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2021.4225",
+        "locator": "Management Science 68(9):6411–6433；2022 年在线与入刊"
+      }
+    ],
+    "authorsBackground": [
+      {
+        "name": "Jiri Chod",
+        "institution": "Boston College, Carroll School of Management",
+        "role": "Ferrante Family Professor and Chairperson",
+        "research": "运营管理、产业组织与公司金融；博士毕业于 University of Rochester。",
+        "url": "https://www.bc.edu/content/bc-web/schools/carroll-school/faculty-research/faculty-directory/jiri-chod.html",
+        "verifiedAt": "2026-12-01"
+      },
+      {
+        "name": "Nikolaos Trichakis",
+        "institution": "MIT Sloan School of Management",
+        "role": "J.C. Penney Professor of Management; Professor of Operations Management",
+        "research": "不确定性优化、数据驱动优化及医疗、供应链与金融应用；MIT 运筹学博士。",
+        "url": "https://mitsloan.mit.edu/faculty/directory/nikos-trichakis",
+        "verifiedAt": "2026-12-01"
+      }
+    ],
+    "method": "theory"
+  },
+  {
+    "doi": "10.1111/poms.13518",
+    "title": "Platform Information Transparency and Effects on Third-Party Suppliers and Offline Retailers",
+    "journal": "POM",
+    "year": 2021,
+    "evidenceLevel": "fulltext",
+    "version": "Kobe University 存档的 Accepted Manuscript；页码按手稿正文",
+    "checkedAt": "2026-12-01",
+    "methodTags": [
+      "博弈论",
+      "信息共享",
+      "平台运营",
+      "渠道选择"
+    ],
+    "question": "平台分享需求信息，如何改变供应商的销售模式选择及线下零售商的利益？",
+    "summary": "将平台的信息政策、佣金与供应商的渠道选择联立分析。透明度会改变销售模式，但并不使所有渠道成员受益。",
+    "model": {
+      "players": "一个供应商、一个线上平台、一个线下零售商；均最大化利润。",
+      "decisions": "共享承诺、佣金率、批发或代理模式、批发价与两渠道零售价。",
+      "timing": "信息政策 → 佣金 → 销售模式 → 需求实现及信息披露 → 批发价 → 零售价。",
+      "information": "平台与零售商观察真实需求潜力；供应商原先只知道其分布。",
+      "assumptions": "线性可替代渠道需求；共同随机市场潜力；生产成本归零；共享真实信息。",
+      "solution": "子博弈精炼均衡，逆向归纳；先求四种信息与模式组合的定价子博弈。",
+      "extensions": "仅向代理商共享、零售商披露信息、预先承诺销售模式（§6）。"
+    },
+    "findings": [
+      {
+        "text": "共享信息时，平台选择使供应商愿意采用代理模式的临界佣金。",
+        "condition": "基本模型、需求信息共享子博弈；佣金内生。",
+        "locator": "§5.1，Proposition 1，正文第17页"
+      },
+      {
+        "text": "均衡中，标准化需求不确定性不超过阈值时共享并采用代理模式；超过阈值则隐瞒并采用批发模式。",
+        "condition": "阈值随渠道替代程度变化；不能简化成平台总会共享。",
+        "locator": "§5.3，Proposition 3 / Figure 3，正文第20–22页"
+      },
+      {
+        "text": "平台的均衡信息共享损害线下零售商利润。",
+        "condition": "命题6所覆盖的低、中需求不确定性区域；相对不共享的对应均衡。",
+        "locator": "§6.2，Proposition 6，正文第23页"
+      }
+    ],
+    "limitations": "结论依赖平台先行动、线性需求及平台和零售商完全获知需求；不直接代表多平台竞争或有噪声预测。",
+    "sources": [
+      {
+        "label": "期刊 DOI",
+        "url": "https://doi.org/10.1111/poms.13518",
+        "locator": "Production and Operations Management 30(11):4219–4235"
+      },
+      {
+        "label": "Kobe University 作者接收稿",
+        "url": "https://da.lib.kobe-u.ac.jp/da/kernel/90008810/90008810.pdf",
+        "locator": "§3 / Figure 1（模型）；§5–6（命题）；存档 PDF 含1页封面"
+      }
+    ],
+    "authorsBackground": [
+      {
+        "name": "Yusuke Zennyo",
+        "institution": "Kobe University, Graduate School of Business Administration",
+        "role": "Professor of Business Economics",
+        "research": "平台商业、产业组织；Kobe University 商学博士。",
+        "url": "https://b.kobe-u.ac.jp/en/faculty/zennyo/",
+        "checkedAt": "2026-12-01"
+      }
+    ],
+    "sourceVersion": "Kobe University 存档的 Accepted Manuscript；页码按手稿正文",
+    "verifiedAt": "2026-12-01",
+    "method": "theory"
+  },
+  {
+    "doi": "10.1111/poms.13343",
+    "title": "An Investigation into Direct Selling: Information Flow and Supply Chain Structure",
+    "journal": "POM",
+    "year": 2021,
+    "evidenceLevel": "fulltext",
+    "version": "Hong Kong Polytechnic University 存档的同行评审后 Pre-Published Version；页码按手稿正文",
+    "checkedAt": "2026-12-01",
+    "methodTags": [
+      "博弈论",
+      "信息共享",
+      "供应商侵入",
+      "渠道结构"
+    ],
+    "question": "供应商直销如何改变横向与纵向信息流，以及供应链成员的利润？",
+    "summary": "比较双边垄断、零售商竞争和供应商竞争三种结构，将直销的结构效应与信息效应分解。",
+    "model": {
+      "players": "两种替代产品；分别考虑单供单零、单供双零、双供单零。",
+      "decisions": "直销选择、横向信号交换、纵向有偿信号获取、批发价、订货及直销量。",
+      "timing": "给定渠道设计：信息协议 → 信号实现 → 批发价 → 零售订货 → 直销量。",
+      "information": "企业拥有私有需求信号；直销改善供应商信号；另有协议分享及自愿披露。",
+      "assumptions": "线性逆需求、数量竞争、正态需求与信号；直销具有额外单位成本。",
+      "solution": "分阶段求解信息与运营子博弈；正态更新及线性决策规则，比较事前利润。",
+      "extensions": "改变直销后供应商信号质量；附录讨论反向信息协议顺序。"
+    },
+    "findings": [
+      {
+        "text": "零售商竞争下，供应商直销时两零售商不交换信号，而供应商向双方购买信号。",
+        "condition": "结构 R 与基本信号质量设定；信息获取包含差异化支付。",
+        "locator": "§3.2，Proposition 3，正文第19页"
+      },
+      {
+        "text": "供应商只有在直销单位成本低于对应结构的阈值时才愿意直销。",
+        "condition": "阈值依赖市场规模、竞争强度和渠道结构。",
+        "locator": "§4.1，Proposition 6，正文第25页"
+      },
+      {
+        "text": "直销降低零售商的信息收益，但当直销成本较高时，结构效应可使零售商总利润增加。",
+        "condition": "分别比较每种结构的利润阈值；不意味着所有直销均利好零售商。",
+        "locator": "§4.3，Proposition 7 / Table 9，正文第28–29页"
+      }
+    ],
+    "limitations": "模型只比较指定的两层、两产品结构；主要结论采用线性需求与正态信号，不应外推到任意网络或信息分布。",
+    "sources": [
+      {
+        "label": "期刊 DOI",
+        "url": "https://doi.org/10.1111/poms.13343",
+        "locator": "Production and Operations Management 30(6):1785–1803"
+      },
+      {
+        "label": "PolyU 作者接收稿",
+        "url": "https://ira.lib.polyu.edu.hk/bitstream/10397/89914/1/Hao_Investigation_Direct_Selling.pdf",
+        "locator": "§2 / Figure 1（模型）；§3–4（命题）；§5（扩展）"
+      }
+    ],
+    "authorsBackground": [],
+    "sourceVersion": "Hong Kong Polytechnic University 存档的同行评审后 Pre-Published Version；页码按手稿正文",
+    "verifiedAt": "2026-12-01",
+    "method": "theory"
+  },
+  {
+    "doi": "10.1287/opre.2020.2008",
+    "onlineDate": "2020-12-15",
+    "title": "Technical Note—On Revenue Management with Strategic Customers Choosing When and What to Buy",
+    "journal": "OR",
+    "year": 2021,
+    "evidenceLevel": "fulltext",
+    "version": "MIT 存档的 Author's final manuscript；正文页码比存档 PDF 页码少1",
+    "checkedAt": "2026-12-01",
+    "methodTags": [
+      "动态博弈",
+      "机制设计",
+      "收益管理",
+      "策略消费者"
+    ],
+    "question": "顾客同时选择何时买、买什么时，简单固定价格距离最优动态定价有多远？",
+    "summary": "用多维机制设计的松弛与分解建立收入上界，再评估固定价格政策的理论保证和数值表现。",
+    "model": {
+      "players": "一个销售者、泊松到达的异质顾客；多个产品消耗有限资源。",
+      "decisions": "销售者承诺匿名标价政策；顾客选择等待、退出或购买至多一件产品。",
+      "timing": "季初承诺政策 → 连续时间到达 → 观察价格并决定购买时间与产品。",
+      "information": "顾客的到达时间、估值及衰减率私有；销售者观察成交历史。",
+      "assumptions": "有限销售季、无补货、估值指数衰减且相互独立；虚拟估值满足正则性。",
+      "solution": "顾客对称 Markov 完美均衡；动态机制设计分解、流体极限与模拟。",
+      "extensions": "数值改变产品数量、差异程度、资源组合复杂度及负荷率。"
+    },
+    "findings": [
+      {
+        "text": "构造可计算的收入上界，适用于模型中的所有非预知动态定价政策。",
+        "condition": "独立估值与正则性等本文假设成立。",
+        "locator": "§3，Theorem 1（Revenue Bound），正文第14页"
+      },
+      {
+        "text": "设计的固定价格政策在需求与库存同比扩大的极限下，保证至少约四分之一的最优收入。",
+        "condition": "渐近保证含 O(N^(-1/2)) 误差；不是所有有限样本均严格达到25%。",
+        "locator": "§4.1，Corollary 1，正文第19页"
+      },
+      {
+        "text": "库存相对需求稀缺时，固定价格的保证进一步改善，稀缺程度趋极端时趋近最优。",
+        "condition": "Corollary 1 的库存/需求比条件与流体缩放；不代表任意小库存实例。",
+        "locator": "§4.1，Corollary 1，正文第19–20页"
+      }
+    ],
+    "limitations": "独立估值是分解的关键；作者指出相关估值及更紧上界需要新方法。理论保证与数值实验结果应分开理解。",
+    "sources": [
+      {
+        "label": "期刊 DOI",
+        "url": "https://doi.org/10.1287/opre.2020.2008",
+        "locator": "Operations Research 69(1):175–187；2020-12-15 在线，2021 入刊"
+      },
+      {
+        "label": "MIT 作者接收稿及版本说明",
+        "url": "https://dspace.mit.edu/entities/publication/a9457277-0982-4f32-b749-f7b54a75959e",
+        "locator": "Author's final manuscript；CC BY-NC-SA 4.0"
+      },
+      {
+        "label": "MIT 作者接收稿全文",
+        "url": "https://dspace.mit.edu/server/api/core/bitstreams/8e1214a7-4fa0-49ec-8ec2-1192762d19ff/content",
+        "locator": "§2（模型）；§3 Theorem 1；§4.1 Corollary 1"
+      }
+    ],
+    "authorsBackground": [
+      {
+        "name": "Nikolaos Trichakis",
+        "institution": "MIT Sloan School of Management",
+        "role": "J.C. Penney Professor of Management；Professor of Operations Management",
+        "research": "不确定性优化、数据驱动优化、医疗与供应链；MIT 运筹学博士。",
+        "url": "https://mitsloan.mit.edu/faculty/directory/nikos-trichakis",
+        "checkedAt": "2026-12-01"
+      }
+    ],
+    "sourceVersion": "MIT 存档的 Author's final manuscript；正文页码比存档 PDF 页码少1",
+    "verifiedAt": "2026-12-01",
+    "method": "theory"
+  },
+  {
+    "doi": "10.1287/opre.2019.1976",
+    "onlineDate": "2020-12-03",
+    "method": "analytical",
+    "title": "To Pool or Not to Pool: Queueing Design for Large-Scale Service Systems",
+    "journal": "OR",
+    "year": 2021,
+    "evidenceLevel": "fulltext",
+    "version": "作者所在大学公开的 Articles in Advance 正式排版版本；页码按该版本",
+    "checkedAt": "2026-12-01",
+    "methodTags": [
+      "排队论",
+      "随机系统",
+      "流体近似",
+      "服务运营"
+    ],
+    "question": "大型服务系统是否总应合并队列？分队列能否以更少资源达到服务水平目标？",
+    "summary": "比较共享队列与独立队列加最短队列路由，刻画顾客放弃等待时的服务水平与配置取舍。",
+    "model": {
+      "players": "同质服务台与有随机耐心的顾客；系统设计者选择队列结构与人员数。",
+      "decisions": "共享队列或独立队列；独立队列使用 join-the-shortest-queue 路由。",
+      "timing": "确定结构与服务台数 → 顾客到达并路由 → 等待、服务或放弃。",
+      "information": "基本路由需要观测全部队长；第7节讨论只使用部分队长信息。",
+      "assumptions": "泊松到达；独立指数服务和耐心；FCFS、禁止换队；核心比较为适度过载。",
+      "solution": "流体模型、稳态及多服务台极限定理；不是战略博弈或均衡求解。",
+      "extensions": "服务水平约束下的人员配置，以及部分信息路由（§6–7）。"
+    },
+    "findings": [
+      {
+        "text": "大规模极限下，最短队列路由的独立队列与共享队列具有相同放弃率及总体平均实际等待时间。",
+        "condition": "1 < ρ < 1 + θ/μ 的适度过载及 Theorem 5 的缩放条件。",
+        "locator": "§5.2，Theorem 5(ii)–(iii)，第10页"
+      },
+      {
+        "text": "独立队列使一部分顾客免于等待，但需要等待者的平均潜在等待时间更长。",
+        "condition": "同一适度过载极限；不能解读成每位顾客都受益。",
+        "locator": "§5.2，Theorem 5(iv)–(v)，第10–11页"
+      },
+      {
+        "text": "独立队列的潜在等待时间更分散，体现响应速度与公平性的取舍。",
+        "condition": "Theorem 5(ix) 比较的是潜在等待时间方差，非一般福利指标。",
+        "locator": "§5.2，Theorem 5(ix) 及解释，第11页"
+      }
+    ],
+    "limitations": "这是随机系统解析模型，非策略型顾客模型；渐近结论不能直接当成小规模系统的精确比较，且不同等待指标不可混用。",
+    "sources": [
+      {
+        "label": "期刊 DOI",
+        "url": "https://doi.org/10.1287/opre.2019.1976",
+        "locator": "Operations Research 69(6):1866–1885；2020-12-03 在线，2021 入刊"
+      },
+      {
+        "label": "NC State 作者公开全文",
+        "url": "https://yunanliu.wordpress.ncsu.edu/files/2020/12/opre.2019.1976.pdf",
+        "locator": "§3（模型）；§4（流体极限）；§5.2 Theorem 5（比较）；PDF 含封面"
+      }
+    ],
+    "authorsBackground": [],
+    "sourceVersion": "作者所在大学公开的 Articles in Advance 正式排版版本；页码按该版本",
+    "verifiedAt": "2026-12-01"
+  }
+]

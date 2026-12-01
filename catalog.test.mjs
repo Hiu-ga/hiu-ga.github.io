@@ -1,0 +1,17 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFile} from 'node:fs/promises';
+import {mergePapers,filterPapers,upsertRecords,escapeHtml,safeUrl,bibtex,normalizeLive} from './core.mjs';
+const read=async f=>JSON.parse(await readFile(new URL('./'+f,import.meta.url),'utf8'));
+const manifest=await read('manifest.json'),analyses=await read('analyses.json');
+const raw=(await Promise.all(manifest.journals.map(j=>read(j.id+'.json')))).flat();
+const papers=mergePapers(raw,analyses);
+const defaults={q:'',journal:'',year:'',method:'',topic:'',evidence:false,saved:false,notices:false,sort:'newest'};
+test('five-journal corpus has unique DOI records and a bounded publication range',()=>{assert.equal(manifest.journals.length,5);assert.equal(new Set(raw.map(p=>p.doi)).size,raw.length);assert.equal(raw.length,manifest.total);for(const p of raw){assert.ok(p.date>='2020');assert.ok(p.date<=manifest.rangeEnd);assert.ok(p.title&&p.authors);assert.ok(manifest.journals.some(j=>j.id===p.journal));}});
+test('every full-text analysis resolves to a real record and cites qualified findings',()=>{for(const a of analyses){const p=papers.find(p=>p.doi===a.doi);assert.ok(p);assert.equal(p.journal,a.journal);assert.ok(a.sources.every(s=>s.url.startsWith('https://')&&s.locator));assert.ok(a.findings.length>=2);assert.ok(a.findings.every(f=>f.condition&&f.locator));}});
+test('combined search, method, journal and evidence filters return only matching records',()=>{const results=filterPapers(papers,{...defaults,journal:'MS',method:'theory',evidence:true,q:'blockchain'});assert.ok(results.length>=1);assert.ok(results.every(p=>p.journal==='MS'&&p.analysis&&p.methods.includes('theory')));assert.equal(filterPapers(papers,{...defaults,q:'unmatchable_xyz_91'}).length,0);});
+test('saved view includes only selected DOI and does not leak other records',()=>{const selected=papers[4];const results=filterPapers(papers,{...defaults,saved:true,notices:true},new Set([selected.doi]));assert.equal(results.length,1);assert.equal(results[0].doi,selected.doi);});
+test('metadata refresh deduplicates without erasing known dates or author affiliations',()=>{const old=raw.find(p=>p.onlineDate&&p.authors.length);assert.ok(old);const updated={...old,title:'Updated title',onlineDate:null,authors:[],firstSeen:'2099-01-01'};const rows=upsertRecords([old],[updated]);assert.equal(rows.length,1);assert.equal(rows[0].title,'Updated title');assert.equal(rows[0].onlineDate,old.onlineDate);assert.deepEqual(rows[0].authors,old.authors);assert.equal(rows[0].firstSeen,old.firstSeen);});
+test('untrusted metadata is escaped and unsafe links are rejected',()=>{assert.equal(escapeHtml('<img onerror="x">'),'&lt;img onerror=&quot;x&quot;&gt;');assert.equal(safeUrl('javascript:alert(1)'),'#');assert.ok(safeUrl('https://doi.org/10.1/test').startsWith('https://'));});
+test('missing acceptance date is not inferred from DOI or deposit time',()=>{const p=normalizeLive({DOI:'10.1287/test.2019.1',title:['Example'],issued:{'date-parts':[[2021,4]]},deposited:{'date-time':'2025-01-01'}},'OR');assert.equal(p.acceptedDate,null);assert.equal(p.date,'2021-04');});
+test('BibTeX includes complete authors, DOI and publication year',()=>{const p=raw.find(p=>p.authors.length>2);const b=bibtex(p);assert.ok(b.includes(p.doi));assert.ok(b.includes(p.authors.map(a=>a.name).join(' and ')));assert.ok(b.includes(p.date.slice(0,4)));});

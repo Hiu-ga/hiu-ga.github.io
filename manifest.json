@@ -1,0 +1,125 @@
+{
+  "version": 1,
+  "rangeStart": "2020-01-01",
+  "rangeEnd": "2026-12-01",
+  "generatedAt": "2026-12-01T05:26:09.294386+00:00",
+  "journals": [
+    {
+      "id": "MS",
+      "name": "Management Science",
+      "issn": "0025-1909",
+      "official": "https://pubsonline.informs.org/toc/mnsc/0/0",
+      "count": 3357,
+      "crossrefReported": 3357,
+      "excludedOutsideFirstPublicDate": 0,
+      "fetchedAt": "2026-12-01T05:16:03.315193+00:00",
+      "oldest": "2020-01",
+      "newest": "2026-11-30",
+      "openAbstractCount": 0,
+      "status": "ok",
+      "years": {
+        "2020": 315,
+        "2021": 401,
+        "2022": 456,
+        "2023": 438,
+        "2024": 468,
+        "2025": 473,
+        "2026": 806
+      }
+    },
+    {
+      "id": "MSOM",
+      "name": "Manufacturing & Service Operations Management",
+      "issn": "1523-4614",
+      "official": "https://pubsonline.informs.org/toc/msom/0/0",
+      "count": 996,
+      "crossrefReported": 996,
+      "excludedOutsideFirstPublicDate": 0,
+      "fetchedAt": "2026-12-01T05:16:03.315193+00:00",
+      "oldest": "2020-01",
+      "newest": "2026-11-30",
+      "openAbstractCount": 0,
+      "status": "ok",
+      "years": {
+        "2020": 104,
+        "2021": 88,
+        "2022": 199,
+        "2023": 135,
+        "2024": 142,
+        "2025": 122,
+        "2026": 206
+      }
+    },
+    {
+      "id": "POM",
+      "name": "Production and Operations Management",
+      "issn": "1059-1478",
+      "official": "https://journals.sagepub.com/toc/pao/0/ja",
+      "count": 1713,
+      "crossrefReported": 1713,
+      "excludedOutsideFirstPublicDate": 0,
+      "fetchedAt": "2026-12-01T05:20:36.431939+00:00",
+      "oldest": "2020-01-01",
+      "newest": "2026-11-30",
+      "openAbstractCount": 108,
+      "status": "ok",
+      "years": {
+        "2020": 163,
+        "2021": 302,
+        "2022": 283,
+        "2023": 240,
+        "2024": 244,
+        "2025": 249,
+        "2026": 232
+      }
+    },
+    {
+      "id": "OR",
+      "name": "Operations Research",
+      "issn": "0030-364X",
+      "official": "https://pubsonline.informs.org/toc/opre/0/0",
+      "count": 1178,
+      "crossrefReported": 1178,
+      "excludedOutsideFirstPublicDate": 0,
+      "fetchedAt": "2026-12-01T05:21:56.858584+00:00",
+      "oldest": "2020-01",
+      "newest": "2026-11-30",
+      "openAbstractCount": 0,
+      "status": "ok",
+      "years": {
+        "2020": 114,
+        "2021": 115,
+        "2022": 203,
+        "2023": 145,
+        "2024": 164,
+        "2025": 202,
+        "2026": 235
+      }
+    },
+    {
+      "id": "JOM",
+      "name": "Journal of Operations Management",
+      "issn": "0272-6963",
+      "official": "https://onlinelibrary.wiley.com/toc/18731317/0/0",
+      "count": 362,
+      "crossrefReported": 362,
+      "excludedOutsideFirstPublicDate": 0,
+      "fetchedAt": "2026-12-01T05:24:13.374531+00:00",
+      "oldest": "2020-01-06",
+      "newest": "2026-11-03",
+      "openAbstractCount": 49,
+      "status": "ok",
+      "years": {
+        "2020": 50,
+        "2021": 34,
+        "2022": 62,
+        "2023": 57,
+        "2024": 60,
+        "2025": 68,
+        "2026": 31
+      }
+    }
+  ],
+  "total": 7606,
+  "coverage": "Crossref journal-article records with first public date from 2020. Publisher indexing may lag. Not a complete list of private acceptances."
+}
