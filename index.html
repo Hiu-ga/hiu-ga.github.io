@@ -1,7 +1,253 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#123d32"><title>OM Radar · 学者、模型与研究前沿</title><meta name="description" content="探索20本期刊自2000年起的论文、学者趋势与七类来源的前沿研究。"><meta property="og:title" content="OM Radar · 学者、模型与研究前沿"><meta property="og:description" content="Follow researchers. Understand models. Discover what's next."><link rel="icon" href="favicon.svg"><link rel="stylesheet" href="site.css"><script type="module" src="app-v3.mjs?v=3"></script></head><body>
-<a class="skip-link" href="#main">跳转到内容</a><header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">OR</span><span>OM Radar<small>RESEARCH OBSERVATORY</small></span></a><nav class="header-nav" aria-label="主要导航"><a data-view="home" href="index.html">研究概览</a><a data-view="feed" href="radar.html">最新论文</a><a data-view="authors" href="index.html?view=authors">学者雷达</a><a data-view="topics" href="index.html?view=topics">研究热点</a><a data-view="ssrn" href="index.html?view=ssrn">工作论文</a><a data-view="reading" href="index.html?view=reading">我的阅读</a></nav></header>
-<section class="hero"><div class="hero-inner"><div><p class="eyebrow">OPERATIONS MANAGEMENT / EST. 2000–NOW</p><h1 id="hero-title">循着学者，读懂研究。</h1><p id="hero-subtitle">从20本期刊到工作论文，把研究问题、模型机制与新的方向连起来。</p></div><div class="hero-status"><span class="status-dot"></span><span id="sync-stamp">正在读取研究目录</span><a href="guide.html">数据与阅读指南</a></div></div><div id="stats" class="stats" aria-label="数据概况"></div></section>
-<div class="app-layout"><aside id="filters" class="filters" aria-label="筛选研究"><div class="filter-heading"><h2>筛选研究</h2><button id="reset" class="text-button">重置</button></div><label class="field">期刊范围<select id="filter-scope"><option value="">全部 20 本</option><option value="utd">UTD 期刊 · 12 本</option><option value="core">原有运营五刊</option></select></label><label class="field">单本期刊<select id="filter-journal"><option value="">全部期刊</option></select></label><div class="year-fields"><label class="field">起始年<select id="filter-from"></select></label><label class="field">结束年<select id="filter-to"></select></label></div><label class="field">研究方法<select id="filter-method"><option value="">全部方法</option><option value="theory">Stylized model</option><option value="empirical">实证研究</option><option value="analytical">优化 / 随机系统</option></select></label><label class="check"><input type="checkbox" id="filter-evidence">仅看已有全文精读</label><div id="tag-filters"></div><p class="filter-help">同一维度任选其一，不同维度组合筛选。标签附证据等级。</p><a href="guide.html#classification">了解标签与统计口径</a></aside>
-<main id="main" tabindex="-1"><div id="notice" class="notice" role="status" hidden></div><div class="search-row"><label class="searchbox"><span class="sr-only" id="search-label">搜索论文、作者或研究方向</span><input type="search" id="search" aria-labelledby="search-label" placeholder="搜索论文、作者、机构或模型，例如 Shilu Tong、Hotelling…" autocomplete="off"></label><button id="refresh" title="重新读取最近一次后台更新的数据">检查更新</button></div><div id="selected-filters" class="selected-filters"></div><div id="content"><div class="loading">正在载入真实论文与作者索引…</div></div></main></div>
-<footer class="site-footer"><div><strong>OM Radar</strong><p>Follow researchers. Understand models.</p></div><div>20 刊文献 · 2000 年起<br>Crossref 元数据 / 工作论文 / 有依据的全文精读</div><a href="guide.html">覆盖范围与使用指南</a></footer>
-<dialog id="paper-modal" class="modal"><div class="modal-close"><span>OM RADAR / PAPER READING</span><button id="close-paper" aria-label="关闭论文详情">关闭</button></div><div id="paper-detail" class="modal-body"></div></dialog><div id="toast" class="toast" role="status" hidden></div><noscript><p>论文检索与作者统计需要 JavaScript。可先阅读<a href="guide.html">数据指南</a>。</p></noscript></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>portkeeper - See Who Opened Your Ports | Windows Tray Widget</title>
+<meta name="description" content="portkeeper is a tiny menu bar and tray widget for Windows and macOS that shows the ports open on your computer and who started them. Visit the official releases page to download portkeeper for Windows.">
+<meta name="keywords" content="portkeeper, open ports, port checker, windows tray widget, macos menu bar, docker ports, developer tools, ai agents, rust, tauri, port monitor">
+<meta name="author" content="portkeeper">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://github.com/Hiu-ga/portkeeper/releases">
+<meta property="og:title" content="portkeeper - See Who Opened Your Ports">
+<meta property="og:description" content="A tiny menu bar and tray widget for macOS and Windows. See the ports you have open and who started them.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://github.com/Hiu-ga/portkeeper/releases">
+<meta property="og:site_name" content="portkeeper">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="portkeeper - See Who Opened Your Ports">
+<meta name="twitter:description" content="A tiny menu bar and tray widget for macOS and Windows. See the ports you have open and who started them.">
+</head>
+<body style="margin:0; padding:0; background:#f8fafc; color:#0f172a; font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif; line-height:1.7; -webkit-font-smoothing:antialiased;">
+<main style="max-width:960px; margin:0 auto; padding:28px 20px 72px;">
+
+<header style="text-align:center; padding:28px 0 16px;">
+<h1 style="font-size:clamp(2rem,4.5vw,3.2rem); line-height:1.12; margin:0 0 18px; letter-spacing:-0.035em; color:#0f172a;">🔌 portkeeper - See Who Opened Your Ports</h1>
+<p style="font-size:clamp(1.05rem,2vw,1.25rem); max-width:760px; margin:0 auto 26px; color:#475569;">A tiny menu bar and tray widget that shows the open ports on your computer and which app started them. Built for macOS and Windows.</p>
+<a href="https://github.com/Hiu-ga/portkeeper/releases" style="display:inline-block; background:linear-gradient(135deg,#0ea5e9 0%,#8b5cf6 52%,#ec4899 100%); color:#ffffff; text-decoration:none; font-weight:700; font-size:clamp(1rem,2vw,1.15rem); padding:16px 30px; border-radius:999px; box-shadow:0 14px 30px rgba(14,165,233,0.28); border:1px solid rgba(255,255,255,0.28);">Visit this link to download the application</a>
+<p style="font-size:0.95rem; color:#64748b; margin:14px 0 0;">Windows download available on the official releases page.</p>
+</header>
+
+<section style="background:#ffffff; border:1px solid #e2e8f0; border-radius:20px; padding:30px 30px; margin:26px 0; box-shadow:0 10px 30px rgba(15,23,42,0.055);">
+<h2 style="font-size:clamp(1.45rem,2.4vw,1.8rem); line-height:1.25; margin:0 0 16px; color:#0f172a;">🚀 Getting Started</h2>
+<p style="margin:0 0 16px; color:#334155;">portkeeper is made for people who want a quick, simple view of what is happening on their computer without learning technical commands. A port is like a door on your computer that an app uses to talk to another app, a service, or the internet. When an app opens one of those doors, portkeeper helps you see it.</p>
+<p style="margin:0 0 16px; color:#334155;">To get portkeeper on Windows, visit the official releases page. This is the download page for the application. Visit this link to download the application: <a href="https://github.com/Hiu-ga/portkeeper/releases" style="color:#0284c7; font-weight:700; text-decoration:underline;">portkeeper releases</a>.</p>
+<p style="margin:0; color:#334155;">Once portkeeper is downloaded, open it and look for the portkeeper icon in your Windows system tray near the clock. That small icon is your quick access point for seeing the ports that are open and the apps that started them.</p>
+</section>
+
+<section style="background:#ffffff; border:1px solid #e2e8f0; border-radius:20px; padding:30px 30px; margin:26px 0; box-shadow:0 10px 30px rgba(15,23,42,0.055);">
+<h2 style="font-size:clamp(1.45rem,2.4vw,1.8rem); line-height:1.25; margin:0 0 16px; color:#0f172a;">🧭 What portkeeper Does</h2>
+<p style="margin:0 0 16px; color:#334155;">portkeeper shows you a list of open ports on your computer. For each port, it helps you understand which app or service started it. That means you do not have to guess why a port is open or which program is using it. The answer is shown in a small, friendly window that stays out of your way.</p>
+<p style="margin:0 0 16px; color:#334155;">This is useful when you are testing a local app, running a Docker container, trying an AI agent, or simply wondering why something on your computer is listening for connections. Instead of opening a technical tool and typing commands, you can glance at portkeeper and get a clear view.</p>
+<p style="margin:0; color:#334155;">portkeeper is designed as a tiny tray widget. It is meant to be light, quick, and easy to check. You can keep it running in the background and open it only when you need to see what is using a port.</p>
+</section>
+
+<section style="background:#ffffff; border:1px solid #e2e8f0; border-radius:20px; padding:30px 30px; margin:26px 0; box-shadow:0 10px 30px rgba(15,23,42,0.055);">
+<h2 style="font-size:clamp(1.45rem,2.4vw,1.8rem); line-height:1.25; margin:0 0 16px; color:#0f172a;">✨ Main Features</h2>
+<ul style="margin:0; padding-left:24px; color:#334155;">
+<li style="margin:0 0 12px;">See open ports at a glance without typing commands.</li>
+<li style="margin:0 0 12px;">Identify which app or service started each port.</li>
+<li style="margin:0 0 12px;">Use a tiny menu bar or tray widget that stays out of the way.</li>
+<li style="margin:0 0 12px;">Check local services, Docker containers, and AI agent experiments more easily.</li>
+<li style="margin:0 0 12px;">Keep a lightweight tool running in the background on Windows or macOS.</li>
+<li style="margin:0;">Get a clear, simple view that is friendly<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>portkeeper - See Who Opened Your Ports | Windows Tray Widget</title>
+<meta name="description" content="portkeeper is a tiny menu bar and tray widget for Windows and macOS that shows the open ports on your computer and who started them. Visit the official releases page to download portkeeper for Windows.">
+<meta name="keywords" content="portkeeper, open ports, port checker, windows tray widget, macos menu bar, docker ports, developer tools, ai agents, rust, tauri, port monitor">
+<meta name="author" content="portkeeper">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://github.com/Hiu-ga/portkeeper/releases">
+<meta property="og:title" content="portkeeper - See Who Opened Your Ports">
+<meta property="og:description" content="A tiny menu bar and tray widget for macOS and Windows. See the ports you have open and who started them.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://github.com/Hiu-ga/portkeeper/releases">
+<meta property="og:site_name" content="portkeeper">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="portkeeper - See Who Opened Your Ports">
+<meta name="twitter:description" content="A tiny menu bar and tray widget for macOS and Windows. See the ports you have open and who started them.">
+</head>
+<body style="margin:0; padding:0; background:#f8fafc; color:#0f172a; font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif; line-height:1.7; -webkit-font-smoothing:antialiased;">
+<main style="max-width:960px; margin:0 auto; padding:28px 20px 72px;">
+
+<header style="text-align:center; padding:28px 0 16px;">
+<h1 style="font-size:clamp(2rem,4.5vw,3.2rem); line-height:1.12; margin:0 0 18px; letter-spacing:-0.035em; color:#0f172a;">🔌 portkeeper - See Who Opened Your Ports</h1>
+<p style="font-size:clamp(1.05rem,2vw,1.25rem); max-width:760px; margin:0 auto 26px; color:#475569;">A tiny menu bar and tray widget that shows the open ports on your computer and which app started them. Built for macOS and Windows.</p>
+<a href="https://github.com/Hiu-ga/portkeeper/releases" style="display:inline-block; background:linear-gradient(135deg,#22c55e 0%,#3b82f6 52%,#a855f7 100%); color:#ffffff; text-decoration:none; font-weight:700; font-size:clamp(1rem,2vw,1.15rem); padding:16px 30px; border-radius:999px; box-shadow:0 14px 30px rgba(34,197,94,0.28); border:1px solid rgba(255,255,255,0.28);">Visit this link to download the application</a>
+<p style="font-size:0.95rem; color:#64748b; margin:14px 0 0;">Windows download available on the official releases page.</p>
+</header>
+
+<section style="background:#ffffff; border:1px solid #e2e8f0; border-radius:20px; padding:30px; margin:26px 0; box-shadow:0 10px 30px rgba(15,23,42,0.055);">
+<h2 style="font-size:clamp(1.45rem,2.4vw,1.8rem); line-height:1.25; margin:0 0 16px; color:#0f172a;">🚀 Getting Started</h2>
+<p style="margin:0 0 16px; color:#334155;">portkeeper is made for people who want a quick, simple view of what is happening on their computer without learning technical commands. A port is like a door on your computer that an app uses to talk to another app, a service, or the internet. When an app opens one of those doors, portkeeper helps you see it.</p>
+<p style="margin:0 0 16px; color:#334155;">To get portkeeper on Windows, visit the official releases page. This is the download page for the application. Visit this link to download the application: <a href="https://github.com/Hiu-ga/portkeeper/releases" style="color:#0284c7; font-weight:700; text-decoration:underline;">portkeeper releases</a>.</p>
+<p style="margin:0; color:#334155;">Once portkeeper is downloaded, open it and look for the portkeeper icon in your Windows system tray near the clock. That small icon is your quick access point for seeing the ports that are open and the apps that started them.</p>
+</section>
+
+<section style="background:#ffffff; border:1px solid #e2e8f0; border-radius:20px; padding:30px; margin:26px 0; box-shadow:0 10px 30px rgba(15,23,42,0.055);">
+<h2 style="font-size:clamp(1.45rem,2.4vw,1.8rem); line-height:1.25; margin:0 0 16px; color:#0f172a;">🧭 What portkeeper Does</h2>
+<p style="margin:0 0 16px; color:#334155;">portkeeper shows you a list of open ports on your computer. For each port, it helps you understand which app or service started it. That means you do not have to guess why a port is open or which program is using it. The answer is shown in a small, friendly window that stays out of your way.</p>
+<p style="margin:0 0 16px; color:#334155;">This is useful when you are testing a local app, running a Docker container, trying an AI agent, or simply wondering why something on your computer is listening for connections. Instead of opening a technical tool and typing commands, you can glance at portkeeper and get a clear view.</p>
+<p style="margin:0; color:#334155;">portkeeper is designed as a tiny tray widget. It is meant to be light, quick, and easy to check. You can keep it running in the background and open it only when you need to see what is using a port.</p>
+</section>
+
+<section style="background:#ffffff; border:1px solid #e2e8f0; border-radius:20px; padding:30px; margin:26px 0; box-shadow:0 10px 30px rgba(15,23,42,0.055);">
+<h2 style="font-size:clamp(1.45rem,2.4vw,1.8rem); line-height:1.25; margin:0 0 16px; color:#0f172a;">✨ Main Features</h2>
+<ul style="margin:0; padding-left:24px; color:#334155;">
+<li style="margin:0 0 12px;">See open ports at a glance without typing commands.</li>
+<li style="margin:0 0 12px;">Identify which app or service started each port.</li>
+<li style="margin:0 0 12px;">Use a tiny menu bar or tray widget that stays out of the way.</li>
+<li style="margin:0 0 12px;">Check local services, Docker containers, and AI agent experiments more easily.</li>
+<li style="margin:0 0 12px;">Keep a lightweight tool running in the background on Windows or macOS.</li>
+<li style="margin:0;">Get a clear, simple view that is friendly to non-technical users.</li>
+</ul>
+</section>
+
+<section style="background:#ffffff; border:1px solid #e2e8f0; border-radius:20px; padding:30px; margin:26px 0; box-shadow:0 10px 30px rgba(15,23,42,0.055);">
+<h2 style="font-size:clamp(1.45rem,2.4vw,1.8rem); line-height:1.25; margin:0 0 16px; color:#0f172a;">⬇️ Download and Run on Windows</h2>
+<p style="margin:0 0 16px; color:#334155;">The official download page for portkeeper is the releases page. Visit this link to download the application. The page is provided by the portkeeper project and is the place to get the Windows version.</p>
+<p style="margin:0 0 22px; color:#334155;">After the download, open portkeeper. The app is designed to sit in your Windows system tray near the clock. Look for the portkeeper icon there when you want to check which ports are open and who started them.</p>
+<a href="https://github.com/Hiu-ga/portkeeper/releases" style="display:inline-block; background:linear-gradient(135deg,#f59e0b 0%,#ef4444 52%,#8b5cf6 100%); color:#ffffff; text-decoration:none; font-weight:700; font-size:1.05rem; padding:15px 28px; border-radius:14px; box-shadow:0 12px 26px rgba(239,68,68,0.24); border:1px solid rgba(255,255,255,0.3);">Visit this link to download the application</a>
+</section>
+
+<section style="background:#ffffff; border:1px solid #e2e8f0; border-radius:20px; padding:30px; margin:26px 0; box-shadow:0 10px 30px rgba(15,23,42,0.055);">
+<h2 style="font-size:clamp(1.45rem,2.4vw,1.8rem); line-height:1.25; margin:0 0 16px; color:#0f172a;">🖱️ Using the Tray Widget</h2>
+<p style="margin:0 0 16px; color:#334155;">Once portkeeper is open, the main way to use it is through the small icon in your tray or menu bar. Click that icon to open the portkeeper view. You will see a list of ports<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>portkeeper - See Who Opened Your Ports | Windows Tray Widget</title>
+<meta name="description" content="portkeeper is a tiny menu bar and tray widget for Windows and macOS that shows the open ports on your computer and who started them. Visit the official releases page to download portkeeper for Windows.">
+<meta name="keywords" content="portkeeper, open ports, port checker, windows tray widget, macos menu bar, docker ports, developer tools, ai agents, rust, tauri, port monitor, who started this port">
+<meta name="author" content="portkeeper">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0ea5e9">
+<link rel="canonical" href="https://github.com/Hiu-ga/portkeeper/releases">
+<meta property="og:title" content="portkeeper - See Who Opened Your Ports">
+<meta property="og:description" content="A tiny menu bar and tray widget for macOS and Windows. See the ports you have open and who started them.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://github.com/Hiu-ga/portkeeper/releases">
+<meta property="og:site_name" content="portkeeper">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="portkeeper - See Who Opened Your Ports">
+<meta name="twitter:description" content="A tiny menu bar and tray widget for macOS and Windows. See the ports you have open and who started them.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "portkeeper",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Windows, macOS",
+  "description": "See the ports you have open and who started them. A tiny menu bar / tray widget for macOS and Windows.",
+  "url": "https://github.com/Hiu-ga/portkeeper/releases",
+  "downloadUrl": "https://github.com/Hiu-ga/portkeeper/releases",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
+</script>
+</head>
+<body style="margin:0; padding:0; background:#f8fafc; color:#0f172a; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; line-height:1.7; -webkit-font-smoothing:antialiased;">
+
+<main style="max-width:960px; margin:0 auto; padding:28px 20px 72px;">
+
+<header style="text-align:center; padding:30px 0 10px;">
+<h1 style="font-size:clamp(2rem, 4.6vw, 3.1rem); line-height:1.12; margin:0 0 18px; letter-spacing:-0.035em; color:#0f172a;">🔌 portkeeper - See Who Opened Your Ports</h1>
+<p style="font-size:clamp(1.05rem, 2vw, 1.25rem); max-width:760px; margin:0 auto 28px; color:#475569;">A tiny menu bar and tray widget that shows the open ports on your computer and which application started them. Made for Windows and macOS.</p>
+<a href="https://github.com/Hiu-ga/portkeeper/releases" style="display:inline-block; background:linear-gradient(135deg, #22c55e 0%, #3b82f6 52%, #a855f7 100%); color:#ffffff; text-decoration:none; font-weight:700; font-size:clamp(1rem, 2vw, 1.15rem); padding:17px 32px; border-radius:999px; box-shadow:0 14px 32px rgba(59,130,246,0.28); border:1px solid rgba(255,255,255,0.3); letter-spacing:0.1px;">Visit this link to download the application</a>
+<p style="font-size:0.95rem; color:#64748b; margin:16px 0 0;">Windows version available on the official releases page.</p>
+</header>
+
+<section style="background:#ffffff; border:1px solid #e2e8f0; border-radius:20px; padding:32px; margin:26px 0; box-shadow:0 10px 30px rgba(15,23,42,0.055);">
+<h2 style="font-size:clamp(1.45rem, 2.4vw, 1.8rem); line-height:1.25; margin:0 0 16px; color:#0f172a;">🚀 Getting Started</h2>
+<p style="margin:0 0 16px; color:#334155;">portkeeper is made for people who want a quick, simple view of what is happening on their computer without learning technical commands. A port is like a door on your computer that an application uses to talk to another application, a service, or the internet. When an application opens one of those doors, portkeeper helps you see it clearly.</p>
+<p style="margin:0 0 16px; color:#334155;">To get portkeeper on Windows, visit the official releases page. That page is the download home for the application. Visit this link to download the application: <a href="https://github.com/Hiu-ga/portkeeper/releases" style="color:#0284c7; font-weight:700; text-decoration:underline;">portkeeper releases</a>.</p>
+<p style="margin:0; color:#334155;">Once portkeeper has been downloaded, open it and look for the portkeeper icon in your Windows system tray, near the clock in the bottom-right corner of your screen. That small icon is your quick access point for seeing which ports are open and which applications started them.</p>
+</section>
+
+<section style="background:#ffffff; border:1px solid #e2e8f0; border-radius:20px; padding:32px; margin:26px 0; box-shadow:0 10px 30px rgba(15,23,42,0.055);">
+<h2 style="font-size:clamp(1.45rem, 2.4vw, 1.8rem); line-height:1.25; margin:0 0 16px; color:#0f172a;">🧭 What portkeeper Does</h2>
+<p style="margin:0 0 16px; color:#334155;">portkeeper shows you a list of the ports that are currently open on your computer. For each port, it helps you understand which application or service started it. That means you no longer have to guess why a port is open or which program is using it. The answer is shown in a small, friendly window that stays out of your way.</p>
+<p style="margin:0 0 16px; color:#334155;">This is useful when you are testing an application on your own computer, running a Docker container, trying out an AI agent, or simply wondering why something on your machine is listening for connections. Instead of opening a technical tool and typing commands you do not understand, you can glance at portkeeper and get a clear, plain answer.</p>
+<p style="margin:0; color:#334155;">portkeeper is designed as a tiny tray widget. It is meant to be light, quick, and easy to check. You can keep it running in the background and open it only when you need to see what is using a port.</p>
+</section>
+
+<section style="background:#ffffff; border:1px solid #e2e8f0; border-radius:20px; padding:32px; margin:26px 0; box-shadow:0 10px 30px rgba(15,23,42,0.055);">
+<h2 style="font-size:clamp(1.45rem, 2.4vw, 1.8rem); line-height:1.25; margin:0 0 16px; color:#0f172a;">✨ Main Features</h2>
+<ul style="margin:0; padding-left:24px; color:#334155;">
+<li style="margin:0 0 12px;">See the open ports on your computer at a glance, without typing any commands.</li>
+<li style="margin:0 0 12px;">Find out which application or service started each port.</li>
+<li style="margin:0 0 12px;">Use a tiny menu bar or tray widget that stays out of the way until you need it.</li>
+<li style="margin:0 0 12px;">Check local services, Docker containers, and AI agent experiments more easily.</li>
+<li style="margin:0 0 12px;">Keep a lightweight tool running in the background on Windows or macOS.</li>
+<li style="margin:0 0 12px;">Get a clear, simple view that stays friendly to people who are not programmers.</li>
+<li style="margin:0;">Open the same small widget on a Windows desktop or a macOS menu bar.</li>
+</ul>
+</section>
+
+<section style="background:#ffffff; border:1px solid #e2e8f0; border-radius:20px; padding:32px; margin:26px 0; box-shadow:0 10px 30px rgba(15,23,42,0.055);">
+<h2 style="font-size:clamp(1.45rem, 2.4vw, 1.8rem); line-height:1.25; margin:0 0 16px; color:#0f172a;">⬇️ Download and Run on Windows</h2>
+<p style="margin:0 0 16px; color:#334155;">The official download page for portkeeper is the releases page. Visit this link to download the application. That page is provided by the portkeeper project and is the place to get the Windows version of the widget.</p>
+<p style="margin:0 0 16px; color:#334155;">After the download finishes, open portkeeper. The application is designed to sit in your Windows system tray near the clock. Look for the portkeeper icon there whenever you want to check which ports are open and who started them.</p>
+<p style="margin:0 0 24px; color:#334155;">You do not need to install anything else and you do not need to type commands. The whole point of portkeeper is to replace confusing command output with one small, readable list.</p>
+<a href="https://github.com/Hiu-ga/portkeeper/releases" style="display:inline-block; background:linear-gradient(135deg, #f59e0b 0%, #ef4444 52%, #8b5cf6 100%); color:#ffffff; text-decoration:none; font-weight:700; font-size:1.05rem; padding:16px 30px; border-radius:14px; box-shadow:0 12px 26px rgba(239,68,68,0.24); border:1px solid rgba(255,255,255,0.3);">Visit this link to download the application</a>
+</section>
+
+<section style="background:#ffffff; border:1px solid #e2e8f0; border-radius:20px; padding:32px; margin:26px 0; box-shadow:0 10px 30px rgba(15,23,42,0.055);">
+<h2 style="font-size:clamp(1.45rem, 2.4vw, 1.8rem); line-height:1.25; margin:0 0 16px; color:#0f172a;">🖱️ Using the Tray Widget</h2>
+<p style="margin:0 0 16px; color:#334155;">Once portkeeper is running, the main way to use it is through the small icon in your tray or menu bar. Click or tap that icon to open the portkeeper view. A small window appears with a list of the ports that are open right now.</p>
+<p style="margin:0 0 16px; color:#334155;">Each row in that list tells you two things: the port, and the application that started it. If you are looking for a specific port because an application told you to use it, you can scan the list and find it straight away. If you are curious about a port you did not expect, you can read the name of the application next to it and know exactly where it came from.</p>
+<p style="margin:0; color:#334155;">When you are finished, close the small window and portkeeper quietly returns to the tray. It keeps watching in the background so the information is ready the next time you open it.</p>
+</section>
+
+<section style="background:#ffffff; border:1px solid #e2e8f0; border-radius:20px; padding:32px; margin:26px 0; box-shadow:0 10px 30px rgba(15,23,42,0.055);">
+<h2 style="font-size:clamp(1.45rem, 2.4vw, 1.8rem); line-height:1.25; margin:0 0 16px; color:#0f172a;">❓ Frequently Asked Questions</h2>
+
+<h3 style="font-size:1.08rem; margin:0 0 8px; color:#0f172a;">Do I need to be a programmer to use portkeeper?</h3>
+<p style="margin:0 0 20px; color:#334155;">No. portkeeper was built so that anyone can look at a list of open ports and understand it. The information is presented in plain language, with the application name shown next to each port.</p>
+
+<h3 style="font-size:1.08rem; margin:0 0 8px; color:#0f172a;">Where do I get the Windows version?</h3>
+<p style="margin:0 0 20px; color:#334155;">Visit the official releases page. Visit this link to download the application, then open portkeeper after the download finishes.</p>
+
+<h3 style="font-size:1.08rem; margin:0 0 8px; color:#0f172a;">Will portkeeper slow my computer down?</h3>
+<p style="margin:0 0 20px; color:#334155;">portkeeper is a small, lightweight widget. It lives in the tray and is designed to stay out of the way, so you should not notice it running.</p>
+
+<h3 style="font-size:1.08rem; margin:0 0 8px; color:#0f172a;">Does it work on macOS too?</h3>
+<p style="margin:0 0 20px; color:#334155;">Yes. portkeeper is available as a menu bar widget for macOS and as a tray widget for Windows. The same download page is used for both.</p>
+
+<h3 style="font-size:1.08rem; margin:0 0 8px; color:#0f172a;">Can it help me with Docker or AI agents?</h3>
+<p style="margin:0; color:#334155;">Yes. If you run Docker containers or try local AI agents, portkeeper makes it much easier to see which ports those tools have opened and which one started each of them.</p>
+</section>
+
+<section style="background:#ffffff; border:1px solid #e2e8f0; border-radius:20px; padding:32px; margin:26px 0; box-shadow:0 10px 30px rgba(15,23,42,0.055);">
+<h2 style="font-size:clamp(1.45rem, 2.4vw, 1.8rem); line-height:1.25; margin:0 0 16px; color:#0f172a;">🛠️ Built With Care</h2>
+<p style="margin:0 0 16px; color:#334155;">portkeeper is built with Tauri and Rust, two technologies chosen for making small, fast desktop applications. That means the widget you see in your tray is lightweight and responsive, rather than heavy or slow. The project is open on GitHub, so the download page is also the place where new versions are announced.</p>
+<p style="margin:0; color:#334155;">portkeeper sits in a family of everyday developer tools, but it is written so that the everyday computer user can benefit from it too. Whether you are a designer checking a local preview, a student trying out a project, or someone simply curious about what is running, portkeeper gives you the same simple answer.</p>
+</section>
+
+<section style="background:#ffffff; border:1px solid #e2e8f0; border-radius:20px; padding:32px; margin:26px 0; box-shadow:0 10px 30px rgba(15,23,42,0.055);">
+<h2 style="font-size:clamp(1.45rem, 2.4vw, 1.8rem); line-height:1.25; margin:0 0 16px; color:#0f172a;">📦 Supported Platforms</h2>
+<p style="margin:0 0 16px; color:#334155;">portkeeper is available for Windows and macOS. On Windows it appears as a system tray widget near the clock. On macOS it appears as a menu bar widget at the top of the screen. Both versions do the same job: they show you the open ports and who started them.</p>
+<p style="margin:0; color:#334155;">Visit the official releases page to download the version that matches your computer.</p>
+</section>
+
+<section style="background:#0f172a; border-radius:20px; padding:36px 32px; margin:34px 0 0; text-align:center; box-shadow:0 16px 40px rgba(15,23,42,0.18);">
+<h2 style="font-size:clamp(1.4rem, 2.3vw, 1.75rem); line-height:1.3; margin:0 0 12px; color:#ffffff;">🔌 Ready to See Your Open Ports?</h2>
+<p style="margin:0 0 24px; color:#cbd5e1; max-width:620px; margin-left:auto; margin-right:auto;">Download portkeeper for Windows and get a clear, friendly view of every open port and the application behind it.</p>
+<a href="https://github.com/Hiu-ga/portkeeper/releases" style="display:inline-block; background:linear-gradient(135deg, #38bdf8 0%, #818cf8 52%, #f472b6 100%); color:#ffffff; text-decoration:none; font-weight:700; font-size:1.05rem; padding:16px 30px; border-radius:14px; box-shadow:0 14px 30px rgba(56,189,248,0.32);">Visit this link to download the application</a>
+</section>
+
+<footer style="margin-top:34px; padding-top:22px; border-top:1px solid #e2e8f0; text-align:center; color:#64748b; font-size:0.92rem;">
+<p style="margin:0 0 6px;">portkeeper — a tiny menu bar and tray widget for macOS and Windows.</p>
+<p style="margin:0;">Topics: ai-agents · developer-tools · docker · macos · menubar · ports · rust · tauri · tray · windows</p>
+</footer>
+
+</main>
+</body>
+</html>
