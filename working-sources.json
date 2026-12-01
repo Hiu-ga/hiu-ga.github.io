@@ -1,0 +1,111 @@
+{
+  "version": 3,
+  "authorPages": [
+    {
+      "label": "Shilu Tong",
+      "url": "https://myweb.cuhk.edu.cn/tongshilu/Home/Research"
+    },
+    {
+      "label": "Ming Hu",
+      "url": "https://individual.utoronto.ca/minghu/"
+    },
+    {
+      "label": "Gérard Cachon",
+      "url": "https://oid.wharton.upenn.edu/profile/cachon/"
+    },
+    {
+      "label": "Gad Allon",
+      "url": "https://oid.wharton.upenn.edu/profile/gadallon/"
+    },
+    {
+      "label": "Senthil Veeraraghavan",
+      "url": "https://oid.wharton.upenn.edu/profile/senthilv/"
+    },
+    {
+      "label": "Marshall Fisher",
+      "url": "https://oid.wharton.upenn.edu/profile/fisher/"
+    },
+    {
+      "label": "Serguei Netessine",
+      "url": "https://oid.wharton.upenn.edu/profile/netessin/"
+    },
+    {
+      "label": "Christian Terwiesch",
+      "url": "https://oid.wharton.upenn.edu/profile/terwiesc/"
+    },
+    {
+      "label": "Víctor Martínez de Albéniz",
+      "url": "https://www.iese.edu/faculty-research/faculty/victor-martinez-de-albeniz/"
+    },
+    {
+      "label": "Vishal Gaur",
+      "url": "https://business.cornell.edu/profiles/vg77/"
+    },
+    {
+      "label": "Jiri Chod",
+      "url": "https://www.bc.edu/content/bc-web/schools/carroll-school/faculty-research/faculty-directory/jiri-chod.html"
+    },
+    {
+      "label": "Nikolaos Trichakis",
+      "url": "https://mitsloan.mit.edu/faculty/directory/nikos-trichakis"
+    },
+    {
+      "label": "S. Alex Yang",
+      "url": "https://www.london.edu/faculty-and-research/faculty-profiles/y/yang-s"
+    },
+    {
+      "label": "Gerry Tsoukalas",
+      "url": "https://www.sbs.ox.ac.uk/about-us/people/gerry-tsoukalas"
+    },
+    {
+      "label": "Yao Cui",
+      "url": "https://business.cornell.edu/profiles/yc2268/"
+    },
+    {
+      "label": "John R. Birge",
+      "url": "https://www.chicagobooth.edu/faculty/directory/b/john-r-birge"
+    },
+    {
+      "label": "Dimitris Bertsimas",
+      "url": "https://mitsloan.mit.edu/faculty/directory/dimitris-bertsimas"
+    },
+    {
+      "label": "Nitin Bakshi",
+      "url": "https://profiles.faculty.utah.edu/u6008135"
+    },
+    {
+      "label": "Diwas KC",
+      "url": "https://goizueta.emory.edu/faculty/profiles/diwas-kc"
+    },
+    {
+      "label": "Hau L. Lee",
+      "url": "https://kingcenter.stanford.edu/people/hau-lee"
+    },
+    {
+      "label": "David Simchi-Levi",
+      "url": "https://ilpstex.mit.edu/content/faculty-profiles/david-simchilevi"
+    },
+    {
+      "label": "Awi Federgruen",
+      "url": "https://business.columbia.edu/faculty/people/awi-federgruen"
+    },
+    {
+      "label": "Ruicheng Ao — MIT Papers",
+      "url": "https://www.mit.edu/~aorc/papers.html"
+    }
+  ],
+  "conferencePages": [
+    {
+      "label": "COLT 2026 · PMLR 336",
+      "url": "https://proceedings.mlr.press/v336/"
+    },
+    {
+      "label": "ALT 2026 · PMLR 313",
+      "url": "https://proceedings.mlr.press/v313/"
+    },
+    {
+      "label": "ICML 2025 · PMLR 267",
+      "url": "https://proceedings.mlr.press/v267/"
+    }
+  ]
+}

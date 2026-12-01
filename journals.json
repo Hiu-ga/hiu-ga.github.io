@@ -1,0 +1,303 @@
+[
+  {
+    "id": "MS",
+    "name": "Management Science",
+    "issn": "0025-1909",
+    "official": "https://pubsonline.informs.org/toc/mnsc/0/0",
+    "utd": true,
+    "group": "运营与运筹",
+    "startYear": 1954
+  },
+  {
+    "id": "MSOM",
+    "name": "Manufacturing & Service Operations Management",
+    "issn": "1523-4614",
+    "official": "https://pubsonline.informs.org/toc/msom/0/0",
+    "utd": true,
+    "group": "运营与运筹",
+    "startYear": 1999
+  },
+  {
+    "id": "POM",
+    "name": "Production and Operations Management",
+    "issn": "1059-1478",
+    "official": "https://journals.sagepub.com/toc/pao/0/ja",
+    "utd": true,
+    "group": "运营与运筹",
+    "startYear": 1992
+  },
+  {
+    "id": "OR",
+    "name": "Operations Research",
+    "issn": "0030-364X",
+    "official": "https://pubsonline.informs.org/toc/opre/0/0",
+    "utd": true,
+    "group": "运营与运筹",
+    "startYear": 1952
+  },
+  {
+    "id": "JOM",
+    "name": "Journal of Operations Management",
+    "issn": "0272-6963",
+    "official": "https://onlinelibrary.wiley.com/toc/18731317/0/0",
+    "utd": true,
+    "group": "运营与运筹",
+    "startYear": 1982
+  },
+  {
+    "id": "MKS",
+    "name": "Marketing Science",
+    "issn": "0732-2399",
+    "official": "https://pubsonline.informs.org/journal/mksc",
+    "startYear": 1982,
+    "utd": true,
+    "group": "营销",
+    "verificationSources": [
+      "https://pubsonline.informs.org/pb/assets/raw/mksc-journal-flyer-1768938741527.pdf",
+      "https://jsom.utdallas.edu/the-utd-top-100-business-school-research-rankings/index.php",
+      "https://api.crossref.org/journals/0732-2399",
+      "https://pubsonline.informs.org/journal/mksc"
+    ],
+    "verificationStatus": "crossref-verified",
+    "verificationNotes": null
+  },
+  {
+    "id": "ISR",
+    "name": "Information Systems Research",
+    "issn": "1047-7047",
+    "official": "https://pubsonline.informs.org/journal/isre",
+    "startYear": 1990,
+    "utd": true,
+    "group": "信息系统",
+    "verificationSources": [
+      "https://pubsonline.informs.org/doi/10.1287/isre.1.4.351",
+      "https://jsom.utdallas.edu/the-utd-top-100-business-school-research-rankings/index.php",
+      "https://api.crossref.org/journals/1047-7047",
+      "https://pubsonline.informs.org/journal/isre"
+    ],
+    "verificationStatus": "crossref-verified",
+    "verificationNotes": null
+  },
+  {
+    "id": "MISQ",
+    "name": "MIS Quarterly",
+    "issn": "0276-7783",
+    "official": "https://misq.umn.edu/",
+    "startYear": 1977,
+    "utd": true,
+    "group": "信息系统",
+    "verificationSources": [
+      "https://jsom.utdallas.edu/the-utd-top-100-business-school-research-rankings/index.php",
+      "https://api.crossref.org/journals/0276-7783",
+      "https://misq.umn.edu/",
+      "https://carlsonschool.umn.edu/centers-institutes/mis-research-center/history"
+    ],
+    "verificationStatus": "crossref-verified",
+    "verificationNotes": "首期于1977年3月出版，明尼苏达大学 MISRC 官方历史页明确记载。"
+  },
+  {
+    "id": "JMR",
+    "name": "Journal of Marketing Research",
+    "issn": "0022-2437",
+    "official": "https://www.ama.org/journal-of-marketing-research/",
+    "startYear": 1964,
+    "utd": true,
+    "group": "营销",
+    "verificationSources": [
+      "https://jsom.utdallas.edu/the-utd-top-100-business-school-research-rankings/index.php",
+      "https://api.crossref.org/journals/0022-2437",
+      "https://www.ama.org/journal-of-marketing-research/",
+      "https://www.ama.org/2022/12/07/rebecca-hamilton-designated-as-next-journal-of-marketing-research-editor-in-chief/"
+    ],
+    "verificationStatus": "crossref-verified",
+    "verificationNotes": null
+  },
+  {
+    "id": "SMJ",
+    "name": "Strategic Management Journal",
+    "issn": "0143-2095",
+    "official": "https://onlinelibrary.wiley.com/journal/10970266",
+    "startYear": 1980,
+    "utd": true,
+    "group": "战略与组织",
+    "verificationSources": [
+      "https://jsom.utdallas.edu/the-utd-top-100-business-school-research-rankings/index.php",
+      "https://api.crossref.org/journals/0143-2095",
+      "https://onlinelibrary.wiley.com/journal/10970266",
+      "https://www.strategicmanagement.net/publications-resources/sms-journals/strategic-management-journal/"
+    ],
+    "verificationStatus": "crossref-verified",
+    "verificationNotes": null
+  },
+  {
+    "id": "OS",
+    "name": "Organization Science",
+    "issn": "1047-7039",
+    "official": "https://pubsonline.informs.org/journal/orsc",
+    "startYear": 1990,
+    "utd": true,
+    "group": "战略与组织",
+    "verificationSources": [
+      "https://pubsonline.informs.org/pb/assets/raw/orsc-journal-flyer-1768598474660.pdf",
+      "https://jsom.utdallas.edu/the-utd-top-100-business-school-research-rankings/index.php",
+      "https://api.crossref.org/journals/1047-7039",
+      "https://pubsonline.informs.org/journal/orsc"
+    ],
+    "verificationStatus": "crossref-verified",
+    "verificationNotes": null
+  },
+  {
+    "id": "IJOC",
+    "name": "INFORMS Journal on Computing",
+    "issn": "1091-9856",
+    "official": "https://pubsonline.informs.org/journal/ijoc",
+    "startYear": 1989,
+    "utd": true,
+    "group": "运筹与计算",
+    "verificationSources": [
+      "https://publishers.issn.org/resource/ISSN/1091-9856",
+      "https://jsom.utdallas.edu/the-utd-top-100-business-school-research-rankings/index.php",
+      "https://api.crossref.org/journals/1091-9856",
+      "https://pubsonline.informs.org/journal/ijoc",
+      "https://pubsonline.informs.org/toc/ijoc/1/1"
+    ],
+    "verificationStatus": "crossref-verified",
+    "verificationNotes": "1989指前身 ORSA Journal on Computing 的创刊年；1091-9856为现刊名印刷ISSN，已确认其Crossref端点可用。Crossref同一刊物记录还包含旧ISSN，使用时按DOI去重。UTD官方名单以 Journal on Computing 列示本刊。"
+  },
+  {
+    "id": "RAND",
+    "name": "The RAND Journal of Economics",
+    "issn": "0741-6261",
+    "official": "https://www.rje.org/",
+    "startYear": 1970,
+    "utd": false,
+    "group": "经济学与计量",
+    "verificationSources": [
+      "https://jsom.utdallas.edu/the-utd-top-100-business-school-research-rankings/index.php",
+      "https://api.crossref.org/journals/0741-6261",
+      "https://www.rje.org/",
+      "https://www.rje.org/issues.html"
+    ],
+    "verificationStatus": "crossref-verified",
+    "verificationNotes": "1970指Bell前身刊物的起始年份；现刊名 The RAND Journal of Economics 自1984年使用。"
+  },
+  {
+    "id": "EJOR",
+    "name": "European Journal of Operational Research",
+    "issn": "0377-2217",
+    "official": "https://www.sciencedirect.com/journal/european-journal-of-operational-research",
+    "startYear": 1977,
+    "utd": false,
+    "group": "运筹与计算",
+    "verificationSources": [
+      "https://www.sciencedirect.com/science/article/pii/S0377221717303600",
+      "https://jsom.utdallas.edu/the-utd-top-100-business-school-research-rankings/index.php",
+      "https://api.crossref.org/journals/0377-2217",
+      "https://www.sciencedirect.com/journal/european-journal-of-operational-research"
+    ],
+    "verificationStatus": "crossref-verified",
+    "verificationNotes": null
+  },
+  {
+    "id": "TRE",
+    "name": "Transportation Research Part E: Logistics and Transportation Review",
+    "issn": "1366-5545",
+    "official": "https://www.sciencedirect.com/journal/transportation-research-part-e-logistics-and-transportation-review",
+    "startYear": 1997,
+    "utd": false,
+    "group": "物流与供应链",
+    "verificationSources": [
+      "https://www.sciencedirect.com/science/article/pii/S1366554522001004",
+      "https://jsom.utdallas.edu/the-utd-top-100-business-school-research-rankings/index.php",
+      "https://api.crossref.org/journals/1366-5545",
+      "https://www.sciencedirect.com/journal/transportation-research-part-e-logistics-and-transportation-review"
+    ],
+    "verificationStatus": "crossref-verified",
+    "verificationNotes": "1997 指现刊名创刊；前身 Logistics and Transportation Review 不并入此起始年份。"
+  },
+  {
+    "id": "JSCM",
+    "name": "Journal of Supply Chain Management",
+    "issn": "1523-2409",
+    "official": "https://onlinelibrary.wiley.com/journal/1745493x",
+    "startYear": 1965,
+    "utd": false,
+    "group": "物流与供应链",
+    "verificationSources": [
+      "https://onlinelibrary.wiley.com/page/journal/1745493x/homepage/productinformation.html",
+      "https://jsom.utdallas.edu/the-utd-top-100-business-school-research-rankings/index.php",
+      "https://api.crossref.org/journals/1523-2409",
+      "https://onlinelibrary.wiley.com/journal/1745493x"
+    ],
+    "verificationStatus": "crossref-verified",
+    "verificationNotes": "1965 指前身 Journal of Purchasing 的首期；现刊名自1999年使用。"
+  },
+  {
+    "id": "AEJAPP",
+    "name": "American Economic Journal: Applied Economics",
+    "issn": "1945-7782",
+    "official": "https://www.aeaweb.org/journals/app",
+    "startYear": 2009,
+    "utd": false,
+    "group": "经济学与计量",
+    "verificationSources": [
+      "https://pubs.aeaweb.org/openurl?genre=journal&stitle=app",
+      "https://jsom.utdallas.edu/the-utd-top-100-business-school-research-rankings/index.php",
+      "https://api.crossref.org/journals/1945-7782",
+      "https://www.aeaweb.org/journals/app"
+    ],
+    "verificationStatus": "crossref-verified",
+    "verificationNotes": null
+  },
+  {
+    "id": "JET",
+    "name": "Journal of Economic Theory",
+    "issn": "0022-0531",
+    "official": "https://www.sciencedirect.com/journal/journal-of-economic-theory",
+    "startYear": 1969,
+    "utd": false,
+    "group": "经济学与计量",
+    "verificationSources": [
+      "https://jsom.utdallas.edu/the-utd-top-100-business-school-research-rankings/index.php",
+      "https://www.sciencedirect.com/journal/journal-of-economic-theory",
+      "https://api.crossref.org/journals/0022-0531",
+      "https://www.sciencedirect.com/science/article/abs/pii/0022053169900118"
+    ],
+    "verificationStatus": "crossref-verified",
+    "verificationNotes": "出版社第1卷第1期日期为1969年6月；Crossref ISSN端点重试核验成功。"
+  },
+  {
+    "id": "AEJMIC",
+    "name": "American Economic Journal: Microeconomics",
+    "issn": "1945-7669",
+    "official": "https://www.aeaweb.org/journals/mic",
+    "startYear": 2009,
+    "utd": false,
+    "group": "经济学与计量",
+    "verificationSources": [
+      "https://www.aeaweb.org/articles?id=10.1257%2Fmic.1.2.i",
+      "https://jsom.utdallas.edu/the-utd-top-100-business-school-research-rankings/index.php",
+      "https://api.crossref.org/journals/1945-7669",
+      "https://www.aeaweb.org/journals/mic"
+    ],
+    "verificationStatus": "crossref-verified",
+    "verificationNotes": null
+  },
+  {
+    "id": "JOE",
+    "name": "Journal of Econometrics",
+    "issn": "0304-4076",
+    "official": "https://www.sciencedirect.com/journal/journal-of-econometrics",
+    "startYear": 1973,
+    "utd": false,
+    "group": "经济学与计量",
+    "verificationSources": [
+      "https://jsom.utdallas.edu/the-utd-top-100-business-school-research-rankings/index.php",
+      "https://www.sciencedirect.com/journal/journal-of-econometrics",
+      "https://api.crossref.org/journals/0304-4076",
+      "https://www.sciencedirect.com/science/article/abs/pii/S0304407623000404"
+    ],
+    "verificationStatus": "crossref-verified",
+    "verificationNotes": "出版社五十周年社论明确创刊于1973年，首期为1973年3月；Crossref ISSN端点重试核验成功。"
+  }
+]

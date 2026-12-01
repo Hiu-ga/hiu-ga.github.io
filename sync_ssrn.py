@@ -41,8 +41,8 @@ def main():
     previous=cache if cache.exists() else ROOT/'ssrn.json'
     old=json.loads(previous.read_text(encoding='utf8')) if previous.exists() else {'papers':[]};papers={p['doi']:p for p in old['papers']}
     for p in seed['papers']:papers[p['doi']]={**papers.get(p['doi'],{}),**p}
-    journal=[]
-    for j in ['MS','MSOM','POM','OR','JOM']:journal.extend(json.loads((ROOT/(j+'.json')).read_text(encoding='utf8')))
+    from datasets import load_all
+    journal=load_all()
     stamp=dt.datetime.now(dt.timezone.utc).isoformat();since=(dt.date.today()-dt.timedelta(days=3*366)).isoformat();checks=[]
     for profile in profiles:
         names={fold(n) for n in [profile['name']]+profile.get('aliases',[])};coauthors=set()

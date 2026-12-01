@@ -1,28 +1,32 @@
 # OM Radar
 
-Open research discovery workspace for operations management: five journals since 2000, scholar activity, topic trends, evidence-labelled model tags and a bounded SSRN watchlist.
+Open operations-management research discovery: 20 journals since 2000 (or journal inception), scholar activity, topic trends, evidence-labelled model notes, and seven bounded working-paper sources.
 
 Website: https://lingyaowang-chloe.github.io/
 
-## Data and methodology
+## Coverage
 
-- 17,082 Crossref records in the initial 2000–2026 snapshot; MS, M&SOM, POM, OR and JOM.
-- Scholar statistics measure this corpus, not lifetime output or research quality. Names are linked by curated aliases, ORCID or institution; uncertain name-only groups are hidden from rankings by default.
-- 22 curated scholar profiles. SSRN records have separate dates and provenance. The daily Crossref search checks up to 40 recent candidates per author and conservatively matches identities. It cannot guarantee complete SSRN coverage or detect every revision.
-- Nine full-text model/empirical reading notes. Other tags are explicitly preliminary. Public abstracts require reusable source rights.
-- Bookmarks, follows and notes remain in each visitor's browser.
+Journal registry: `journals.json`; snapshot counts and date coverage: `manifest.json`. Twelve journals are UTD and eight are related journals. JoE means Journal of Econometrics; AEJ applied means Applied Economics. This is not the full UTD list.
+
+Working sources: SSRN, arXiv, NBER, CEPR, IZA, selected author pages and selected PMLR conferences. `working-papers.json` records source checks, coverage, per-version dates and explicit version links. Same-title matches are candidates, not automatic merges. Errors retain previous records. Working and conference papers do not enter journal publication counts.
+
+Author totals measure the selected corpus, not lifetime output or quality. Name-only identities are uncertain and hidden from rankings by default. arXiv namesakes require additional evidence before entering curated author profiles. The nine existing full-text notes remain separate from preliminary classification; unknown models and findings are never invented.
 
 ## Maintain
 
-Edit profiles.json for reviewed author identities, ssrn-seed.json for verified SSRN dates and summaries, taxonomy.json for classification rules, and analyses.json for sourced full-text notes. The website has no personal owner identity in its interface.
+Edit `profiles.json` for curated scholars, `journals.json` for journals, `ssrn-seed.json` / `working-seed.json` for source-verified entries, `working-sources.json` for watched pages, `taxonomy.json` for classification and `analyses.json` for full-text notes. Public snapshot records seed updates when caches expire. No credentials are stored in data.
 
 ```sh
+pip install -r requirements.txt
 python ingest.py --refresh
 python sync_ssrn.py
-node --test catalog.test.mjs discovery.test.mjs
+python sync_working.py
+node --test catalog.test.mjs discovery.test.mjs working.test.mjs
+python -m unittest -v test_working.py
 node build.mjs
+python -m http.server 8765 --bind 127.0.0.1 --directory _site
 ```
 
-GitHub Actions publishes `_site` after tests pass and runs daily at 07:17 Asia/Shanghai (scheduling can be delayed). Failed journal ingestion prevents a new deployment. SSRN partial failures retain existing records and are visible in the coverage panel. Scheduled workflows in inactive public repositories may be paused by GitHub; check Actions periodically.
+`ingest.py --full` rebuilds all history; ordinary refresh queries newly indexed records with a two-day overlap and checks the last fourteen publication days. JSON detail shards stay below 6 MB. GitHub Actions validates and publishes `_site` daily at 07:17 Asia/Shanghai (platform scheduling may delay). Journal failure prevents deployment; partial working-source failures publish clearly marked retained data. Check Actions if schedules are paused after inactivity.
 
-The private-raw directory is excluded from Git and publication. Only the explicit build allowlist is published. No API keys are required.
+Only the build allowlist is published. `private-cache/`, `private-raw/`, seed-maintenance files and raw working archives are not copied to `_site`. Visitor bookmarks, follows and notes stay in their own browser and are preserved across this upgrade.

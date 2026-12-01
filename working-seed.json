@@ -1,0 +1,576 @@
+{
+  "verifiedAt": "2026-12-01",
+  "papers": [
+    {
+      "id": "nber:w34110",
+      "source": "NBER",
+      "title": "Markups and Cost Pass-through Along the Supply Chain",
+      "authors": [
+        {
+          "name": "Santiago Alvarez-Blaser",
+          "affiliations": [
+            "Harvard Business School"
+          ]
+        },
+        {
+          "name": "Alberto Cavallo",
+          "affiliations": [
+            "Harvard Business School",
+            "NBER"
+          ]
+        },
+        {
+          "name": "Alexander MacKay",
+          "affiliations": [
+            "University of Virginia"
+          ]
+        },
+        {
+          "name": "Paolo Mengano",
+          "affiliations": [
+            "Esade Business School"
+          ]
+        }
+      ],
+      "url": "https://www.nber.org/papers/w34110",
+      "postedDate": "2025-08-11",
+      "updatedDate": "2026-02-13",
+      "doi": "10.3386/w34110",
+      "summary": "研究供应链不同环节的加价分配、成本传导与议价关系。论文使用一家全球制造商的生产成本、批发价和零售价数据，并建立供应链定价模型，量化制造商与零售商相对议价能力的影响因素。",
+      "methods": [
+        "empirical",
+        "theory"
+      ],
+      "sourceUrls": [
+        "https://www.nber.org/papers/w34110",
+        "https://www.nber.org/system/files/working_papers/w34110/revisions/w34110.rev0.pdf"
+      ],
+      "dateEvidence": "2026-12-01 核验 NBER 官方 HTML：citation_publication_date=2025/08/11，采用此发表日期元数据；页面 Issue Date 显示 August 2025，其 time 属性为 2025-08-07，两种字段存在差异，未混用。Revision Date 的 time datetime=2026-02-13T12:00:00Z，可见文字 February 2026。作者机构来自公开版本署名，仅代表该版本。",
+      "relationEvidence": null,
+      "publishedDoi": null,
+      "recordType": "working-paper",
+      "metadataCheckedAt": "2026-12-01"
+    },
+    {
+      "id": "nber:w34392",
+      "source": "NBER",
+      "title": "Who Pays for Tariffs Along the Supply Chain? Evidence from European Wine Tariffs",
+      "authors": [
+        {
+          "name": "Aaron B. Flaaen",
+          "affiliations": []
+        },
+        {
+          "name": "Ali Hortaçsu",
+          "affiliations": []
+        },
+        {
+          "name": "Felix Tintelnot",
+          "affiliations": []
+        },
+        {
+          "name": "Nicolás Urdaneta",
+          "affiliations": []
+        },
+        {
+          "name": "Daniel Yi Xu",
+          "affiliations": []
+        }
+      ],
+      "url": "https://www.nber.org/papers/w34392",
+      "postedDate": "2025-10-20",
+      "updatedDate": "2026-10-21",
+      "doi": "10.3386/w34392",
+      "summary": "研究美国对欧洲葡萄酒征收关税后，价格变化如何沿生产商、进口商、分销商和零售商传导。论文使用一家美国大型葡萄酒进口商的产品级交易数据，将境外供应商和美国分销商的交易价格与零售价相连接，追踪供应链各环节的关税传导。",
+      "methods": [
+        "empirical"
+      ],
+      "sourceUrls": [
+        "https://www.nber.org/papers/w34392"
+      ],
+      "dateEvidence": "2026-12-01 核验 NBER 官方 HTML：citation_publication_date=2025/10/20，采用该公开发表元数据；Issue Date 文字为 October 2025，其 time 属性为 2025-10-16，未混用。Revision Date 可见 October 2026，对应 time datetime=2026-10-21T12:00:00Z。",
+      "relationEvidence": null,
+      "publishedDoi": null,
+      "recordType": "working-paper",
+      "metadataCheckedAt": "2026-12-01"
+    },
+    {
+      "id": "cepr:dp20143",
+      "source": "CEPR",
+      "title": "The AI Supply Chain",
+      "authors": [
+        {
+          "name": "Leonardo Gambacorta",
+          "affiliations": []
+        },
+        {
+          "name": "Vatsala Shreeti",
+          "affiliations": []
+        }
+      ],
+      "url": "https://cepr.org/publications/dp20143",
+      "postedDate": "2025-04-18",
+      "updatedDate": null,
+      "doi": null,
+      "summary": "研究 AI 供应链各层的市场结构及竞争问题。论文按照硬件、云基础设施、训练数据、基础模型和应用五个层次展开分析，讨论固定成本、规模经济、网络效应以及大型科技公司的跨层参与。",
+      "methods": [],
+      "sourceUrls": [
+        "https://cepr.org/publications/dp20143"
+      ],
+      "dateEvidence": "CEPR 官方详情页明确显示 Published: 18 Apr 2025；未列修订日期。公开摘要未明确给出计量识别或形式化模型方法，因此 methods 留空。仅阅读公开摘要，未下载付费全文。",
+      "relationEvidence": null,
+      "publishedDoi": null,
+      "recordType": "working-paper",
+      "metadataCheckedAt": "2026-12-01"
+    },
+    {
+      "id": "cepr:dp20460",
+      "source": "CEPR",
+      "title": "Artificial Intelligence and the Rents of Finance Workers",
+      "authors": [
+        {
+          "name": "Jean-Edouard Colliard",
+          "affiliations": []
+        },
+        {
+          "name": "Junli Zhao",
+          "affiliations": []
+        }
+      ],
+      "url": "https://cepr.org/publications/dp20460",
+      "postedDate": "2025-07-15",
+      "updatedDate": null,
+      "doi": null,
+      "summary": "研究 AI 如何影响金融从业者的激励租金、薪酬与劳动需求。论文以人类和 AI 在投资项目中承担不同任务、劳动者租金随项目规模变化的设定，分析任务技术改进与资本配置之间的联系。",
+      "methods": [
+        "theory"
+      ],
+      "sourceUrls": [
+        "https://cepr.org/publications/dp20460"
+      ],
+      "dateEvidence": "CEPR 官方详情页明确显示 Published: 15 Jul 2025；未列修订日期。方法与简介依据公开摘要的任务分工、agency rents 和激励推导设定，未下载付费全文。",
+      "relationEvidence": null,
+      "publishedDoi": null,
+      "recordType": "working-paper",
+      "metadataCheckedAt": "2026-12-01"
+    },
+    {
+      "id": "cepr:dp20290",
+      "source": "CEPR",
+      "title": "The Complexity Premium",
+      "authors": [
+        {
+          "name": "Johann Fuchs",
+          "affiliations": []
+        },
+        {
+          "name": "Hans Gersbach",
+          "affiliations": []
+        },
+        {
+          "name": "Samuel Schmassmann",
+          "affiliations": []
+        }
+      ],
+      "url": "https://cepr.org/publications/dp20290",
+      "postedDate": "2025-05-23",
+      "updatedDate": "2026-10-13",
+      "doi": null,
+      "summary": "研究任务复杂度、技能门槛与劳动稀缺性如何影响工资和生产率之间的关系。论文建立按任务区分最低技能要求的模型，使用详细职业数据进行校准，并将职业 AI 暴露度纳入自动化情景分析。",
+      "methods": [
+        "theory"
+      ],
+      "sourceUrls": [
+        "https://cepr.org/publications/dp20290"
+      ],
+      "dateEvidence": "CEPR 官方详情页明确显示 Published: 23 May 2025；Revised: 13 Oct 2026。简介依据公开摘要所述 task-based model 与职业数据校准；未把校准直接标为因果实证。未下载付费全文。",
+      "relationEvidence": null,
+      "publishedDoi": null,
+      "recordType": "working-paper",
+      "metadataCheckedAt": "2026-12-01"
+    },
+    {
+      "id": "iza:18224",
+      "source": "IZA",
+      "title": "How AI-Augmented Training Improves Worker Productivity",
+      "authors": [
+        {
+          "name": "Didier Fouarge",
+          "affiliations": [
+            "Maastricht University",
+            "IZA"
+          ]
+        },
+        {
+          "name": "Marie-Christine Fregin",
+          "affiliations": [
+            "Maastricht University"
+          ]
+        },
+        {
+          "name": "Simon Janssen",
+          "affiliations": [
+            "Institute for Employment Research (IAB)",
+            "IZA"
+          ]
+        },
+        {
+          "name": "Mark Levels",
+          "affiliations": [
+            "Maastricht University"
+          ]
+        },
+        {
+          "name": "Raymond Montizaan",
+          "affiliations": [
+            "Maastricht University",
+            "IZA"
+          ]
+        },
+        {
+          "name": "Pelin Özgül",
+          "affiliations": [
+            "Maastricht University"
+          ]
+        },
+        {
+          "name": "Nicholas Rounding",
+          "affiliations": [
+            "Maastricht University"
+          ]
+        },
+        {
+          "name": "Michael Stops",
+          "affiliations": [
+            "Institute for Employment Research (IAB)"
+          ]
+        }
+      ],
+      "url": "https://www.iza.org/publications/dp/18224/how-ai-augmented-training-improves-worker-productivity",
+      "postedDate": "2025-10",
+      "updatedDate": null,
+      "doi": null,
+      "summary": "研究 AI 辅助培训如何影响金融服务公司呼叫中心员工的生产率和服务表现。论文利用提供绩效反馈的 AI 工具分阶段上线开展因果分析，考察通话处理、沟通方式及不同任职年限员工的差异。",
+      "methods": [
+        "empirical"
+      ],
+      "sourceUrls": [
+        "https://www.iza.org/publications/dp/18224/how-ai-augmented-training-improves-worker-productivity",
+        "https://docs.iza.org/dp18224.pdf"
+      ],
+      "dateEvidence": "IZA 官方详情及公开封面显示 October 2025（2025-10），没有核实到日，不填虚构的月初日期。未显示独立修订日期。作者机构按公开封面署名保留，简介依据 Abstract；没有把分阶段上线自动称作随机实验。",
+      "relationEvidence": null,
+      "publishedDoi": null,
+      "recordType": "working-paper",
+      "metadataCheckedAt": "2026-12-01"
+    },
+    {
+      "id": "iza:18574",
+      "source": "IZA",
+      "title": "Toward a Bad Job Economy: AI Adoption, Agency Costs, and Job Design",
+      "authors": [
+        {
+          "name": "Matthias Fahn",
+          "affiliations": []
+        },
+        {
+          "name": "Jin Li",
+          "affiliations": []
+        },
+        {
+          "name": "Chang Sun",
+          "affiliations": []
+        }
+      ],
+      "url": "https://www.iza.org/publications/dp/18574/toward-a-bad-job-economy-ai-adoption-agency-costs-and-job-design",
+      "postedDate": "2026-04",
+      "updatedDate": null,
+      "doi": null,
+      "summary": "研究当员工努力无法写入合同时，AI 采用如何改变薪酬激励与工作设计。论文建立有限责任的委托代理模型，比较 AI 对不同努力成本的影响，并扩展到劳动者采用决策与搜索匹配环境。",
+      "methods": [
+        "theory"
+      ],
+      "sourceUrls": [
+        "https://www.iza.org/publications/dp/18574/toward-a-bad-job-economy-ai-adoption-agency-costs-and-job-design"
+      ],
+      "dateEvidence": "IZA 官方详情页显示 April 2026（2026-04）；未提供可核实的具体日及修订日期，两个日期字段保留空值。简介和方法依据公开摘要明确写出的 principal-agent model with limited liability 与 search-and-matching extension。",
+      "relationEvidence": null,
+      "publishedDoi": null,
+      "recordType": "working-paper",
+      "metadataCheckedAt": "2026-12-01"
+    },
+    {
+      "id": "iza:17434",
+      "source": "IZA",
+      "title": "Gender Differences in Preferences for Flexible Work Hours: Experimental Evidence from an Online Freelancing Platform",
+      "authors": [
+        {
+          "name": "Rakesh Banerjee",
+          "affiliations": []
+        },
+        {
+          "name": "Tushar Bharati",
+          "affiliations": []
+        },
+        {
+          "name": "Adnan Fakir",
+          "affiliations": []
+        },
+        {
+          "name": "Yiwei Qian",
+          "affiliations": []
+        },
+        {
+          "name": "Naveen Sunder",
+          "affiliations": []
+        }
+      ],
+      "url": "https://www.iza.org/publications/dp/17434/gender-differences-in-preferences-for-flexible-work-hours-experimental-evidence-from-an-online-freelancing-platform",
+      "postedDate": "2024-11",
+      "updatedDate": null,
+      "doi": null,
+      "summary": "研究日内工作时间的灵活性如何影响线上自由职业平台的应聘参与及其性别差异。研究者在一个国际平台发布覆盖多类任务的招聘广告，改变工作时间灵活度和工资，比较应聘数量与候选人构成。",
+      "methods": [
+        "empirical"
+      ],
+      "sourceUrls": [
+        "https://www.iza.org/publications/dp/17434/gender-differences-in-preferences-for-flexible-work-hours-experimental-evidence-from-an-online-freelancing-platform"
+      ],
+      "dateEvidence": "IZA 官方详情页显示 November 2024（2024-11），未核实到具体日及修订日期，保留空值。方法依据公开摘要所述平台招聘广告实验，不转述实验结果。",
+      "relationEvidence": null,
+      "publishedDoi": null,
+      "recordType": "working-paper",
+      "metadataCheckedAt": "2026-12-01"
+    },
+    {
+      "id": "home:mit-aorc-optirepair-2602-19439",
+      "source": "AUTHOR",
+      "title": "OptiRepair: Closed-Loop Diagnosis and Repair of Supply Chain Optimization Models with LLM Agents",
+      "authors": [
+        {
+          "name": "Ruicheng Ao",
+          "affiliations": []
+        },
+        {
+          "name": "David Simchi-Levi",
+          "affiliations": []
+        },
+        {
+          "name": "Xinshang Wang",
+          "affiliations": []
+        }
+      ],
+      "url": "https://arxiv.org/abs/2602.19439",
+      "postedDate": null,
+      "updatedDate": null,
+      "doi": "10.48550/arxiv.2602.19439",
+      "summary": "研究大语言模型代理能否诊断并修复供应链优化模型中的不可行性，同时保持运营决策的合理性。文章把求解器反馈下的可行性修复与运营规则验证分为两阶段，并在多级供应链问题集上开展模型评测与训练。",
+      "methods": [],
+      "sourceUrls": [
+        "https://www.mit.edu/~aorc/papers.html",
+        "https://arxiv.org/abs/2602.19439"
+      ],
+      "dateEvidence": "作者 MIT 主页已核验并直接链接此 arXiv 版本；主页未披露首发、修订日期。arXiv 日期另列在 arXiv 来源中。核验：2026-12-01。",
+      "publishedDoi": null,
+      "relatedUrls": [
+        "https://arxiv.org/abs/2602.19439",
+        "https://doi.org/10.48550/arXiv.2602.19439"
+      ],
+      "sourcePage": "https://www.mit.edu/~aorc/papers.html",
+      "recordType": "working-paper",
+      "metadataCheckedAt": "2026-12-01"
+    },
+    {
+      "id": "home:mit-aorc-average-budget-2402-11425",
+      "source": "AUTHOR",
+      "title": "Online Resource Allocation with Average Budget Constraints",
+      "authors": [
+        {
+          "name": "Ruicheng Ao",
+          "affiliations": []
+        },
+        {
+          "name": "Hongyu Chen",
+          "affiliations": []
+        },
+        {
+          "name": "David Simchi-Levi",
+          "affiliations": []
+        },
+        {
+          "name": "Feng Zhu",
+          "affiliations": []
+        }
+      ],
+      "url": "https://arxiv.org/abs/2402.11425",
+      "postedDate": null,
+      "updatedDate": null,
+      "doi": "10.48550/arxiv.2402.11425",
+      "summary": "研究请求顺序到达时，如何在每个获接受请求的平均资源消耗受限的条件下，作出不可撤回的接收或拒绝决策。文章采用在线资源分配与随机预算补充框架，分析策略并使用模拟和纽约出租车数据检验表现。",
+      "methods": [
+        "analytical"
+      ],
+      "sourceUrls": [
+        "https://www.mit.edu/~aorc/papers.html",
+        "https://arxiv.org/abs/2402.11425"
+      ],
+      "dateEvidence": "作者 MIT 主页已核验并直接链接此 arXiv 版本；主页未披露首发、修订日期。arXiv 日期另列在 arXiv 来源中。核验：2026-12-01。",
+      "publishedDoi": null,
+      "relatedUrls": [
+        "https://arxiv.org/abs/2402.11425",
+        "https://doi.org/10.48550/arXiv.2402.11425"
+      ],
+      "sourcePage": "https://www.mit.edu/~aorc/papers.html",
+      "recordType": "working-paper",
+      "metadataCheckedAt": "2026-12-01"
+    },
+    {
+      "id": "conference:pmlr-v235-li24bg",
+      "source": "CONFERENCE",
+      "title": "Privacy Preserving Adaptive Experiment Design",
+      "authors": [
+        {
+          "name": "Jiachun Li",
+          "affiliations": []
+        },
+        {
+          "name": "Kaining Shi",
+          "affiliations": []
+        },
+        {
+          "name": "David Simchi-Levi",
+          "affiliations": []
+        }
+      ],
+      "url": "https://proceedings.mlr.press/v235/li24bg.html",
+      "postedDate": "2024-07-08",
+      "updatedDate": null,
+      "doi": null,
+      "summary": "研究自适应实验如何同时兼顾条件平均处理效应的估计精度、参与者收益和隐私保护。文章在情境多臂老虎机框架中提出多目标优化问题，并用帕累托最优性和差分隐私算法分析实验设计。",
+      "methods": [
+        "analytical"
+      ],
+      "sourceUrls": [
+        "https://proceedings.mlr.press/v235/li24bg.html",
+        "https://proceedings.mlr.press/v235/"
+      ],
+      "dateEvidence": "PMLR官方单篇页面确认ICML 2024、卷235、页28610–28629及作者；卷首页元数据明确 Published ... on 08 July 2024，postedDate据此记录为论文集公开日期。没有使用会议举行日期2024-07-21至27，也没有把页面last compiled时间当论文修订。核验日期2026-12-01。",
+      "publishedDoi": null,
+      "relatedUrls": [
+        "https://raw.githubusercontent.com/mlresearch/v235/main/assets/li24bg/li24bg.pdf"
+      ],
+      "sourcePage": "https://proceedings.mlr.press/v235/",
+      "recordType": "conference-paper",
+      "metadataCheckedAt": "2026-12-01",
+      "venue": "Proceedings of the International Conference on Machine Learning (2024)"
+    },
+    {
+      "id": "conference:pmlr-v267-hu25a",
+      "source": "CONFERENCE",
+      "title": "Contextual Online Decision Making with Infinite-Dimensional Functional Regression",
+      "authors": [
+        {
+          "name": "Haichen Hu",
+          "affiliations": []
+        },
+        {
+          "name": "Rui Ai",
+          "affiliations": []
+        },
+        {
+          "name": "Stephen Bates",
+          "affiliations": []
+        },
+        {
+          "name": "David Simchi-Levi",
+          "affiliations": []
+        }
+      ],
+      "url": "https://proceedings.mlr.press/v267/hu25a.html",
+      "postedDate": "2025-10-06",
+      "updatedDate": null,
+      "doi": null,
+      "summary": "研究带情境信息的序贯决策中，如何处理期望、方差或分位数等不同决策目标。文章以条件分布函数的无限维函数回归为基础，构建在线学习框架并分析估计误差与遗憾界。",
+      "methods": [
+        "analytical"
+      ],
+      "sourceUrls": [
+        "https://proceedings.mlr.press/v267/hu25a.html",
+        "https://proceedings.mlr.press/v267/"
+      ],
+      "dateEvidence": "PMLR官方单篇页面确认ICML 2025、卷267、页24176–24202及作者；卷首页元数据明确 Published ... on 06 October 2025，postedDate据此记录为论文集公开日期。会议举行于2025-07-13至19，未混用会议日期与论文集公开日期；页面last compiled不是修订日期。核验日期2026-12-01。",
+      "publishedDoi": null,
+      "relatedUrls": [
+        "https://raw.githubusercontent.com/mlresearch/v267/main/assets/hu25a/hu25a.pdf"
+      ],
+      "sourcePage": "https://proceedings.mlr.press/v267/",
+      "recordType": "conference-paper",
+      "metadataCheckedAt": "2026-12-01",
+      "venue": "Proceedings of the International Conference on Machine Learning (2025)"
+    },
+    {
+      "id": "arxiv:2603.20617",
+      "source": "ARXIV",
+      "doi": "10.48550/arxiv.2603.20617",
+      "title": "The AI Layoff Trap",
+      "authors": [
+        {
+          "name": "Brett Hemenway Falk",
+          "affiliations": []
+        },
+        {
+          "name": "Gerry Tsoukalas",
+          "affiliations": []
+        }
+      ],
+      "url": "https://arxiv.org/abs/2603.20617",
+      "postedDate": "2026-03-21",
+      "updatedDate": "2026-11-21",
+      "methods": [
+        "theory"
+      ],
+      "summary": "研究企业采用 AI 替代劳动时，个体决策与市场需求之间可能出现的反馈。文章建立战略互动模型，分析企业激励与整体就业、需求之间的关系；完整结论需结合原文假设阅读。",
+      "summaryEvidence": "abstract",
+      "dateEvidence": "arXiv 官方页面 Submission history；首发与最近修订分别记录。核验：2026-12-01。",
+      "sourceUrls": [
+        "https://arxiv.org/abs/2603.20617"
+      ],
+      "recordType": "working-paper",
+      "metadataCheckedAt": "2026-12-01"
+    },
+    {
+      "id": "arxiv:2603.24974",
+      "source": "ARXIV",
+      "doi": "10.48550/arxiv.2603.24974",
+      "title": "The Value of Information in Resource-Constrained Pricing",
+      "authors": [
+        {
+          "name": "Ruicheng Ao",
+          "affiliations": []
+        },
+        {
+          "name": "Jiashuo Jiang",
+          "affiliations": []
+        },
+        {
+          "name": "David Simchi-Levi",
+          "affiliations": []
+        }
+      ],
+      "url": "https://arxiv.org/abs/2603.24974",
+      "postedDate": "2026-03-26",
+      "updatedDate": "2026-11-19",
+      "methods": [
+        "analytical"
+      ],
+      "summary": "研究资源受限且需求未知时，信息如何影响动态定价决策。文章比较不同信息条件下的学习与收益表现，并分析资源约束对信息价值的作用。",
+      "summaryEvidence": "abstract",
+      "dateEvidence": "arXiv 官方页面 Submission history；首发与最近修订分别记录。核验：2026-12-01。",
+      "sourceUrls": [
+        "https://arxiv.org/abs/2603.24974"
+      ],
+      "recordType": "working-paper",
+      "metadataCheckedAt": "2026-12-01"
+    }
+  ]
+}

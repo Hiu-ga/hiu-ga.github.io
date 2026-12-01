@@ -1,4 +1,5 @@
 private-raw/
+private-cache/
 _site/
 __pycache__/
 .env*

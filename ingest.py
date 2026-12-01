@@ -21,13 +21,9 @@ def tag_record(title, abstract):
     # An incomplete-information statement must not also imply complete information.
     if any(t['id']=='asymmetric' for t in tags): tags=[t for t in tags if t['id']!='complete']
     return tags
-JOURNALS = [
-    {'id':'MS','name':'Management Science','issn':'0025-1909','official':'https://pubsonline.informs.org/toc/mnsc/0/0'},
-    {'id':'MSOM','name':'Manufacturing & Service Operations Management','issn':'1523-4614','official':'https://pubsonline.informs.org/toc/msom/0/0'},
-    {'id':'POM','name':'Production and Operations Management','issn':'1059-1478','official':'https://journals.sagepub.com/toc/pao/0/ja'},
-    {'id':'OR','name':'Operations Research','issn':'0030-364X','official':'https://pubsonline.informs.org/toc/opre/0/0'},
-    {'id':'JOM','name':'Journal of Operations Management','issn':'0272-6963','official':'https://onlinelibrary.wiley.com/toc/18731317/0/0'},
-]
+from datasets import read_json,write_json,load_journal,save_shards
+JOURNALS = read_json(ROOT/'journals.json')
+
 
 def clean(s):
     return re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', str(s or '')))).strip()
@@ -54,7 +50,7 @@ def classify(text):
 def normalize(w,jid,seen):
     title=clean(' '.join(w.get('title',[])))
     online=date_of(w,'published-online'); printed=date_of(w,'published-print'); issued=date_of(w,'issued'); published=date_of(w,'published')
-    date=online or published or issued or printed
+    date=min((d for d in [online,published,issued,printed] if d),default=None)
     abstract,license_url=public_abstract(w)
     methods,topics=classify(title+' '+clean(w.get('abstract')))
     authors=[]
@@ -65,55 +61,89 @@ def normalize(w,jid,seen):
 
 def fetch_json(url):
     error=None
-    for attempt in range(4):
+    for attempt in range(5):
         try:
-            with urlopen(Request(url,headers={'User-Agent':'OMRadar/2.0 (public academic metadata research)','Accept':'application/json'}),timeout=40) as r: return json.load(r)
+            with urlopen(Request(url,headers={'User-Agent':'OMRadar/3.0 (public scholarly metadata)','Accept':'application/json'}),timeout=65) as r:return json.load(r)
         except Exception as e:
-            error=e; print(f'Request retry {attempt+1}: {e}',flush=True); time.sleep(min(5*2**attempt,40))
+            error=e;print(f'Request retry {attempt+1}: {e}',flush=True);time.sleep(min(8*2**attempt,60))
     raise RuntimeError(f'Crossref request failed: {error}')
 
-def ingest(j, until, refresh):
-    rawdir=ROOT/'private-raw'; rawdir.mkdir(parents=True,exist_ok=True)
-    outdir=ROOT; outdir.mkdir(parents=True,exist_ok=True)
-    rawfile=rawdir/(j['id']+'.json'); outfile=outdir/(j['id']+'.json')
-    existing={p['doi']:p for p in json.loads(outfile.read_text(encoding='utf8'))} if outfile.exists() else {}
-    stamp=dt.datetime.now(dt.timezone.utc).isoformat()
-    if rawfile.exists() and not refresh:
-        payload=json.loads(rawfile.read_text(encoding='utf8')); works=payload['works']; total=payload['total']; stamp=payload['fetchedAt']
-        if payload.get('rangeStart')!=START or payload.get('rangeEnd')!=until: return ingest(j,until,True)
+def fetch_works(j,until,since=None,recent=False):
+    cursor='*';works=[];seen=set();total=None
+    start=(dt.date.fromisoformat(until)-dt.timedelta(days=14)).isoformat() if recent else START
+    filters=f'from-pub-date:{start},until-pub-date:{until},type:journal-article'
+    if since and not recent:filters+=',from-index-date:'+since
+    while True:
+        query=urlencode({'filter':filters,'rows':500,'cursor':cursor,'select':'DOI,title,author,published-online,published-print,published,issued,abstract,license,volume,issue,page,article-number,deposited,update-to'})
+        msg=fetch_json(f"https://api.crossref.org/journals/{j['issn']}/works?{query}")['message']
+        batch=msg['items'];total=msg['total-results'];fresh={x.get('DOI') for x in batch}-seen
+        if batch and not fresh:raise RuntimeError('Crossref repeated a page; refusing incomplete catalogue')
+        works.extend(batch);seen.update(fresh)
+        print(f"{j['id']} {'recent' if recent else 'incremental' if since else 'full'}: {len(works)}/{total}",flush=True)
+        if len(batch)<500 or len(works)>=total:break
+        cursor=msg.get('next-cursor')
+        if not cursor:raise RuntimeError('Crossref cursor missing')
+        time.sleep(1.5)
+    if len(works)<total:raise RuntimeError(f"Incomplete {j['id']}: {len(works)}/{total}")
+    return works,total
+
+def ingest(j,until,refresh=False,full=False,previous=None):
+    cache=ROOT/'private-cache'/(j['id']+'.json');baseline=None
+    if cache.exists():
+        candidate=read_json(cache)
+        if candidate.get('rangeStart')==START and candidate.get('rangeEnd','')<=until:baseline=candidate
+    if baseline is None and previous:
+        baseline={'papers':load_journal(previous),'meta':previous,'rangeStart':START,'rangeEnd':previous.get('rangeEnd',until)}
+    stamp=dt.datetime.now(dt.timezone.utc).isoformat();excluded=0;mode='snapshot'
+    if baseline and not refresh and not full:
+        papers=baseline['papers'];meta={**j,**baseline['meta']};stamp=meta.get('fetchedAt',stamp)
     else:
-        cursor='*'; works=[]; total=None
-        while True:
-            print(f"Fetching {j['id']} after {len(works)} records",flush=True)
-            query=urlencode({'filter':f'from-pub-date:{START},until-pub-date:{until},type:journal-article','rows':100,'cursor':cursor,'select':'DOI,title,author,published-online,published-print,published,issued,abstract,license,volume,issue,page,article-number,deposited,update-to'})
-            msg=fetch_json(f"https://api.crossref.org/journals/{j['issn']}/works?{query}")['message']
-            total=msg['total-results']; batch=msg['items']; works.extend(batch)
-            print(f"{j['id']}: {len(works)}/{total}",flush=True)
-            next_cursor=msg.get('next-cursor')
-            if not batch or len(works)>=total: break
-            if not next_cursor: raise RuntimeError('Crossref cursor missing before catalogue complete')
-            if len(works)>len(batch) and {x.get('DOI') for x in batch} <= {x.get('DOI') for x in works[:-len(batch)]}: raise RuntimeError('Crossref repeated a page; refusing incomplete catalogue')
-            cursor=next_cursor; time.sleep(1.1)
-        if len(works)<total: raise RuntimeError(f"Incomplete {j['id']}: {len(works)}/{total}")
-        rawfile.write_text(json.dumps({'works':works,'total':total,'fetchedAt':stamp,'rangeStart':START,'rangeEnd':until},ensure_ascii=False),encoding='utf8')
-    bydoi={}
-    excluded=0
-    for w in works:
-        if not w.get('DOI') or not w.get('title'): continue
-        doi=w['DOI'].lower(); p=normalize(w,j['id'],existing.get(doi,{}).get('firstSeen',stamp))
-        # Prefer first public-online year, not the later printed issue year.
-        if not p['date'] or not (START[:4]<=p['date'][:4]<=until[:4]) or p['date']>until:
-            excluded+=1; continue
-        bydoi[doi]=p
-    papers=sorted(bydoi.values(),key=lambda p:(p['date'],p['doi']),reverse=True)
-    tmp=outfile.with_suffix('.tmp');tmp.write_text(json.dumps(papers,ensure_ascii=False,separators=(',',':')),encoding='utf8');tmp.replace(outfile)
-    return {**j,'count':len(papers),'crossrefReported':total,'excludedOutsideFirstPublicDate':excluded,'fetchedAt':stamp,'oldest':min((p['date'] for p in papers),default=None),'newest':max((p['date'] for p in papers),default=None),'openAbstractCount':sum(bool(p['abstract']) for p in papers),'status':'ok','years':{str(y):sum(p['date'][:4]==str(y) for p in papers) for y in range(2000,int(until[:4])+1)}}
+        existing={p['doi']:p for p in baseline['papers']} if baseline else {}
+        since=None
+        if baseline and not full:
+            last=baseline['meta'].get('fetchedAt',baseline['rangeEnd'])[:10]
+            since=(dt.date.fromisoformat(last)-dt.timedelta(days=2)).isoformat()
+        works,total=fetch_works(j,until,since);mode='incremental' if since else 'full'
+        if since:
+            recent,_=fetch_works(j,until,recent=True);works.extend(recent)
+        bydoi=dict(existing) if since else {}
+        for w in works:
+            if not w.get('DOI') or not w.get('title'):continue
+            doi=w['DOI'].lower();p=normalize(w,j['id'],existing.get(doi,{}).get('firstSeen',stamp))
+            if not p['title']:
+                excluded+=1;bydoi.pop(doi,None);continue
+            if not p['date'] or not START[:4]<=p['date'][:4]<=until[:4] or p['date']>until:
+                excluded+=1;bydoi.pop(doi,None);continue
+            bydoi[doi]=p
+        papers=sorted(bydoi.values(),key=lambda p:(p['date'],p['doi']),reverse=True)
+        meta={**j,'lastQueryReported':total,'excludedOutsideFirstPublicDate':excluded,'fetchedAt':stamp,'refreshMode':mode}
+    # Some archives were digitised years after print publication (not new papers).
+    for p in papers:
+        p['date']=min((d for d in [p.get('onlineDate'),p.get('printDate'),p.get('date')] if d),default=None)
+        p['dateBasis']='print' if p.get('printDate') and p['date']==p['printDate'] and p.get('onlineDate') and p['printDate']<p['onlineDate'] else 'online' if p['date']==p.get('onlineDate') else 'publication'
+        if re.match(r'^(book reviews?\b|one on one\b|front matter\b|back matter\b|table of contents\b|preface\b|announcements?\b)',p.get('title',''),re.I):p['recordType']='notice'
+    papers=[p for p in papers if p.get('date') and START[:4]<=p['date'][:4]<=until[:4] and p['date']<=until]
+    papers.sort(key=lambda p:(p['date'],p['doi']),reverse=True)
+    missingTitle=sum(not p.get('title') for p in papers)
+    papers=[p for p in papers if p.get('title')]
+    if missingTitle:meta['excludedMissingTitle']=meta.get('excludedMissingTitle',0)+missingTitle
+    files=save_shards(j['id'],papers)
+    meta={**meta,**j,'files':files,'count':len(papers),'oldest':min((p['date'] for p in papers),default=None),'newest':max((p['date'] for p in papers),default=None),'openAbstractCount':sum(bool(p.get('abstract')) for p in papers),'status':'ok','rangeEnd':until,'years':{str(y):sum(p['date'][:4]==str(y) for p in papers) for y in range(2000,int(until[:4])+1)}}
+    write_json(cache,{'papers':papers,'meta':meta,'rangeStart':START,'rangeEnd':until})
+    print(f"{j['id']} ready: {len(papers)} records, {len(files)} data files",flush=True)
+    return meta
 
 def main():
-    parser=argparse.ArgumentParser();parser.add_argument('--until',default=dt.datetime.now(dt.timezone.utc).date().isoformat());parser.add_argument('--refresh',action='store_true');args=parser.parse_args()
-    with concurrent.futures.ThreadPoolExecutor(max_workers=2) as pool: results=list(pool.map(lambda j:ingest(j,args.until,args.refresh),JOURNALS))
-    manifest={'version':2,'rangeStart':START,'rangeEnd':args.until,'generatedAt':dt.datetime.now(dt.timezone.utc).isoformat(),'journals':results,'total':sum(j['count'] for j in results),'coverage':'Crossref journal-article records with first public date from 2000. Publisher indexing may lag. Not a complete list of private acceptances.'}
-    (ROOT/'manifest.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2),encoding='utf8')
+    parser=argparse.ArgumentParser();parser.add_argument('--until',default=dt.datetime.now(dt.timezone.utc).date().isoformat());parser.add_argument('--refresh',action='store_true',help='Incremental update with an overlap and a recent-publication check');parser.add_argument('--full',action='store_true');parser.add_argument('--only',default='');parser.add_argument('--workers',type=int,default=2);args=parser.parse_args()
+    old=read_json(ROOT/'manifest.json') if (ROOT/'manifest.json').exists() else {'journals':[]}
+    prior={j['id']:j for j in old['journals']};chosen=[j for j in JOURNALS if not args.only or j['id'] in args.only.split(',')]
+    with concurrent.futures.ThreadPoolExecutor(max_workers=max(1,min(2,args.workers))) as pool:results=list(pool.map(lambda j:ingest(j,args.until,args.refresh,args.full,prior.get(j['id'])),chosen))
+    allmeta={**prior,**{j['id']:j for j in results}}
+    if any(j['id'] not in allmeta for j in JOURNALS):
+        print('Selected journals cached; manifest retained until all 20 journals are present.',flush=True);return
+    results=[allmeta[j['id']] for j in JOURNALS]
+    manifest={'version':3,'rangeStart':START,'rangeEnd':args.until,'generatedAt':dt.datetime.now(dt.timezone.utc).isoformat(),'journals':results,'total':sum(j['count'] for j in results),'coverage':'20 selected journals, Crossref records from 2000 or journal inception. Daily incremental indexing updates plus a 14-day publication overlap; not private acceptances.'}
+    write_json(ROOT/'manifest.json',manifest)
     print(json.dumps({'total':manifest['total'],'journals':{j['id']:j['count'] for j in results}},ensure_ascii=False),flush=True)
 
 if __name__=='__main__':main()
